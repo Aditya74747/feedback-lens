@@ -1,0 +1,91 @@
+text,topic,intent,sentiment
+I want to freeze my membership for two months because I am travelling,freeze_cancel,request,neutral
+I cancelled three weeks ago and still have no refund. This is unacceptable,freeze_cancel,complaint,negative
+Can I transfer the rest of my membership to my brother?,freeze_cancel,question,neutral
+ابغى أجمد اشتراكي لمدة شهر بسبب السفر,freeze_cancel,request,neutral
+متى يوصل مبلغ الاسترداد؟ لي شهر أنتظر ومحد رد علي,freeze_cancel,complaint,negative
+كم مرة أقدر أجمد الاشتراك في السنة؟,freeze_cancel,question,neutral
+You charged my card twice this month and nobody can explain why,billing,complaint,negative
+Can I pay in instalments with Tabby?,billing,question,neutral
+Please send me the invoice for my last payment,billing,request,neutral
+انسحب المبلغ مرتين من حسابي وللحين ما رجع,billing,complaint,negative
+هل يوجد تقسيط عن طريق تمارا؟,billing,question,neutral
+ارجو إرسال الفاتورة على الإيميل,billing,request,neutral
+How much is a yearly membership for students?,pricing_offers,question,neutral
+The new prices are ridiculous. I used to pay half of that,pricing_offers,complaint,negative
+Is the national day offer still valid?,pricing_offers,question,neutral
+بكم الاشتراك السنوي؟,pricing_offers,question,neutral
+الأسعار صارت غالية جدا مقارنة بالأندية الثانية,pricing_offers,complaint,negative
+عرض اليوم الوطني ممتاز شكرا لكم,pricing_offers,praise,positive
+What time do you open on Fridays?,opening_hours,question,neutral
+"Your page says 24 hours, but the doors were locked at midnight",opening_hours,complaint,negative
+Please open earlier on weekends,opening_hours,request,neutral
+كم ساعات الدوام في رمضان؟,opening_hours,question,neutral
+جيت الساعة ست الصباح ولقيته مقفل مع إن الموقع يقول مفتوح,opening_hours,complaint,negative
+ياليت تمددون الدوام يوم الجمعة,opening_hours,request,neutral
+The pool water was freezing and full of chlorine today,pool_spa,complaint,negative
+Do you have swimming lessons for kids?,pool_spa,question,neutral
+Loved the new sauna. So relaxing after training,pool_spa,praise,positive
+المسبح مقفل من أسبوعين ومحد يعرف متى يفتح,pool_spa,complaint,negative
+هل المسبح مدفأ في الشتاء؟,pool_spa,question,neutral
+الساونا الجديدة روعة,pool_spa,praise,positive
+Which branches have yoga classes for women?,classes_training,question,neutral
+My personal training session was cancelled at the last minute again,classes_training,complaint,negative
+The Tuesday boxing class is the best part of my week,classes_training,praise,positive
+متى جدول كلاسات الزومبا؟,classes_training,question,neutral
+الكلاس دايم محجوز وما نلقى مكان,classes_training,complaint,negative
+نبي حصص بيلاتس في الفترة المسائية,classes_training,request,neutral
+Half of the treadmills have been out of order since last week,equipment,complaint,negative
+Please add heavier dumbbells to the free weights area,equipment,request,neutral
+Do you have a leg press at the new place?,equipment,question,neutral
+جهاز الصدر خربان من شهر ولا أحد صلحه,equipment,complaint,negative
+الأجهزة الجديدة فخمة يعطيكم العافية,equipment,praise,positive
+ممكن توفرون أوزان أثقل؟,equipment,request,neutral
+After 6 pm it is so packed that I wait 20 minutes for every machine,crowding,complaint,negative
+What is the quietest time to come?,crowding,question,neutral
+Far too many people for such a small gym,crowding,complaint,negative
+زحمة مو طبيعية المغرب وما تلقى جهاز فاضي,crowding,complaint,negative
+النادي صار مزدحم بعد العروض,crowding,complaint,negative
+متى يكون النادي فاضي؟,crowding,question,neutral
+The showers were dirty and there was no soap,facility,complaint,negative
+It is always so clean here. Respect to the cleaning team,facility,praise,positive
+The air conditioning has not worked for days,facility,complaint,negative
+دورات المياه وسخة والريحة لا تطاق,facility,complaint,negative
+هل فيه مواقف سيارات؟,facility,question,neutral
+النادي نظيف ومرتب ما شاء الله,facility,praise,positive
+The app crashes every time I try to book,app_account,complaint,negative
+How do I change the phone number on my account?,app_account,question,neutral
+The new version of the app is so much faster. Nice work,app_account,praise,positive
+التطبيق يعلق وما أقدر أسجل دخول,app_account,complaint,negative
+كيف أغير كلمة المرور؟,app_account,question,neutral
+الباركود ما يشتغل عند البوابة,app_account,complaint,negative
+Are you hiring trainers at the moment?,jobs,question,neutral
+I sent my CV last month. Where can I see the status?,jobs,question,neutral
+I would like to apply for the receptionist position,jobs,request,neutral
+هل عندكم وظائف شاغرة للنساء؟,jobs,question,neutral
+وين أرسل السيرة الذاتية؟,jobs,question,neutral
+ابغى أقدم على وظيفة مدرب,jobs,request,neutral
+The man at reception was rude to me in front of everyone,staff_service,complaint,negative
+Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive
+I have called customer service five times and nobody picks up,staff_service,complaint,negative
+موظف الاستقبال تعامله راقي جدا شكرا له,staff_service,praise,positive
+أرسلت لكم ثلاث مرات ولا أحد يرد,staff_service,complaint,negative
+ابي رقم خدمة العملاء لو سمحتم,staff_service,request,neutral
+Where is your nearest branch to the airport?,branches,question,neutral
+Please open a branch in the north of the city,branches,request,neutral
+You closed the only women's branch in our area,branches,complaint,negative
+وين أقرب فرع لحي النرجس؟,branches,question,neutral
+متى تفتحون فرع في تبوك؟,branches,question,neutral
+نتمنى فرع نسائي في الأحساء,branches,request,neutral
+Does the basic membership include all branches?,membership,question,neutral
+Please renew my subscription starting next month,membership,request,neutral
+Can I bring a guest with me?,membership,question,neutral
+وش الفرق بين الباقات؟,membership,question,neutral
+ابغى أجدد اشتراكي,membership,request,neutral
+هل الاشتراك يشمل جميع الفروع؟,membership,question,neutral
+Good morning everyone,other,other,neutral
+You are simply the best! Thank you,other,praise,positive
+Come with me tomorrow,other,other,neutral
+السلام عليكم,other,other,neutral
+شكرا لكم على كل شي,other,praise,positive
+اللهم صل على سيدنا محمد,other,other,neutral

@@ -1,0 +1,26 @@
+# Original notebooks and old setup files. They hold customer messages and API keys.
+/*.ipynb
+.ipynb_checkpoints/
+legacy/
+
+# Data. Only the made-up sample may be committed.
+*.csv
+*.xlsx
+*.xls
+!data/sample/*.csv
+output/
+.cache/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/

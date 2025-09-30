@@ -1,0 +1,575 @@
+﻿date,network,message_type,language,text,topic,intent,sentiment,english
+2025-05-25,Instagram,Comment,ar,أرسلت لكم ثلاث مرات ولا أحد يرد,app_account,complaint,negative,I have sent you three times and no one is responding.
+2025-05-25,Twitter,Direct Message,ar,عرض اليوم الوطني ممتاز شكرا لكم,pricing_offers,praise,positive,"Today's National Day offer is excellent, thank you."
+2025-05-25,Instagram,Direct Message,en,What is the quietest time to come?,opening_hours,question,neutral,
+2025-05-25,Instagram,Comment,en,Please send me the invoice for my last payment,billing,question,neutral,
+2025-05-25,Instagram,Comment,en,You closed the only women's branch in our area,branches,complaint,negative,
+2025-05-25,Facebook,Direct Message,ar,زحمة مو طبيعية المغرب وما تلقى جهاز فاضي,crowding,complaint,negative,It's extremely crowded in the Marrakech branch and you can't find an empty machine.
+2025-05-24,Facebook,Direct Message,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-05-24,Twitter,Direct Message,ar,النادي نظيف ومرتب ما شاء الله,facility,praise,positive,"The gym is clean and well-maintained, may God bless."
+2025-05-24,Instagram,Direct Message,en,How do I change the phone number on my account? [number],app_account,question,neutral,
+2025-05-24,Twitter,Comment,ar,موظف الاستقبال تعامله راقي جدا شكرا له,staff_service,praise,positive,"The receptionist was very kind to me, thank you."
+2025-05-24,Instagram,Comment,ar,اللهم صل على سيدنا محمد,other,other,neutral,May Allah bless our Prophet Muhammad
+2025-05-24,Facebook,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-05-24,Twitter,Direct Message,en,Please send me the invoice for my last payment,billing,question,neutral,
+2025-05-23,Instagram,Direct Message,ar,موظف الاستقبال تعامله راقي جدا شكرا له,staff_service,praise,positive,"The receptionist was very kind to me, thank you."
+2025-05-23,Instagram,Direct Message,en,It is always so clean here. Respect to the cleaning team,facility,praise,positive,
+2025-05-23,Instagram,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-05-23,Instagram,Comment,ar,زحمة مو طبيعية المغرب وما تلقى جهاز فاضي,crowding,complaint,negative,It's extremely crowded in the Marrakech branch and you can't find an empty machine.
+2025-05-23,Instagram,Direct Message,en,Can I pay in instalments with Tabby?,pricing_offers,question,neutral,
+2025-05-23,Twitter,Comment,ar,النادي صار مزدحم بعد العروض,crowding,complaint,negative,The gym has become crowded after the promotions.
+2025-05-23,Instagram,Comment,ar,موظف الاستقبال تعامله راقي جدا شكرا له,staff_service,praise,positive,"The receptionist was very kind to me, thank you."
+2025-05-23,Facebook,Comment,en,What time do you open on Fridays?,opening_hours,question,neutral,
+2025-05-22,Twitter,Comment,en,I have called customer service five times and nobody picks up,staff_service,complaint,negative,
+2025-05-22,Instagram,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-05-22,Twitter,Direct Message,ar,ياليت تمددون الدوام يوم الجمعة,opening_hours,question,neutral,Could you extend the opening hours on Friday?
+2025-05-22,Facebook,Comment,ar,الأسعار صارت غالية جدا مقارنة بالأندية الثانية,pricing_offers,complaint,negative,The prices have become very expensive compared to other gyms.
+2025-05-22,Facebook,Comment,ar,جهاز الصدر خربان من شهر ولا أحد صلحه,equipment,complaint,negative,The chest press machine is broken for a month and no one has fixed it.
+2025-05-22,Instagram,Direct Message,ar,شكرا لكم على كل شي,other,praise,positive,Thank you for everything.
+2025-05-22,Facebook,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-05-21,Twitter,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-05-21,Instagram,Comment,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-05-21,Twitter,Comment,ar,وين أقرب فرع لحي النرجس؟,branches,question,neutral,What is the nearest branch in Al Najis?
+2025-05-21,Facebook,Direct Message,ar,عرض اليوم الوطني ممتاز شكرا لكم [link],pricing_offers,praise,positive,"Today's National Day offer is excellent, thank you [link]"
+2025-05-21,Instagram,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-05-21,Twitter,Comment,en,After 6 pm it is so packed that I wait 20 minutes for every machine,crowding,complaint,negative,
+2025-05-21,Instagram,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-05-20,Twitter,Comment,ar,شكرا لكم على كل شي,other,praise,positive,Thank you for everything.
+2025-05-20,Facebook,Direct Message,en,The air conditioning has not worked for days [user],facility,complaint,negative,
+2025-05-20,Facebook,Comment,en,The new prices are ridiculous. I used to pay half of that,pricing_offers,complaint,negative,
+2025-05-20,Twitter,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-05-20,Instagram,Direct Message,ar,وش الفرق بين الباقات؟,membership,question,neutral,What is the difference between the packages?
+2025-05-20,Instagram,Comment,ar,نتمنى فرع نسائي في الأحساء,branches,request,neutral,I wish there was a women's branch in Al-Ahsa.
+2025-05-20,Facebook,Direct Message,ar,متى يوصل مبلغ الاسترداد؟ لي شهر أنتظر ومحد رد علي,freeze_cancel,complaint,negative,When will the refund be received? I've been waiting for a month and no one has responded to me.
+2025-05-19,Instagram,Direct Message,en,Come with me tomorrow,other,other,neutral,
+2025-05-19,Instagram,Direct Message,ar,ياليت تمددون الدوام يوم الجمعة [user],opening_hours,question,neutral,Could you extend the opening hours on Friday?
+2025-05-19,Instagram,Comment,en,You closed the only women's branch in our area,branches,complaint,negative,
+2025-05-19,Facebook,Comment,en,The man at reception was rude to me in front of everyone,staff_service,complaint,negative,
+2025-05-19,Twitter,Direct Message,ar,شكرا لكم على كل شي,other,praise,positive,Thank you for everything.
+2025-05-19,Instagram,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-05-19,Twitter,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-05-19,Instagram,Comment,en,Please open earlier on weekends,opening_hours,question,neutral,
+2025-05-18,Instagram,Direct Message,ar,ابغى أجمد اشتراكي لمدة شهر بسبب السفر [link],freeze_cancel,request,neutral,I want to freeze my membership for a month due to travel [link]
+2025-05-18,Instagram,Comment,ar,ممكن توفرون أوزان أثقل؟,equipment,question,neutral,Could you provide heavier weights?
+2025-05-18,Instagram,Comment,en,What is the quietest time to come?,opening_hours,question,neutral,
+2025-05-18,Twitter,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-05-17,Twitter,Comment,en,The man at reception was rude to me in front of everyone,staff_service,complaint,negative,
+2025-05-17,Twitter,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-05-17,Facebook,Direct Message,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-05-17,Instagram,Direct Message,en,The new prices are ridiculous. I used to pay half of that,pricing_offers,complaint,negative,
+2025-05-17,Instagram,Direct Message,ar,زحمة مو طبيعية المغرب وما تلقى جهاز فاضي,crowding,complaint,negative,It's extremely crowded in the Marrakech branch and you can't find an empty machine.
+2025-05-17,Instagram,Comment,en,The Tuesday boxing class is the best part of my week,classes_training,praise,positive,
+2025-05-17,Instagram,Direct Message,en,Can I pay in instalments with Tabby?,pricing_offers,question,neutral,
+2025-05-16,Instagram,Direct Message,ar,الكلاس دايم محجوز وما نلقى مكان,classes_training,complaint,negative,The class is fully booked and we can't find a place.
+2025-05-16,Instagram,Comment,ar,متى يكون النادي فاضي؟,opening_hours,question,neutral,When is the gym empty?
+2025-05-16,Instagram,Comment,en,The new prices are ridiculous. I used to pay half of that,pricing_offers,complaint,negative,
+2025-05-16,Facebook,Direct Message,ar,موظف الاستقبال تعامله راقي جدا شكرا له,staff_service,praise,positive,"The receptionist was very kind to me, thank you."
+2025-05-16,Instagram,Direct Message,ar,شكرا لكم على كل شي,other,praise,positive,Thank you for everything.
+2025-05-15,Facebook,Direct Message,ar,السلام عليكم,other,other,neutral,Peace be upon you
+2025-05-15,Facebook,Comment,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-05-15,Facebook,Comment,en,Please open earlier on weekends,opening_hours,question,neutral,
+2025-05-15,Twitter,Comment,ar,السلام عليكم,other,other,neutral,Peace be upon you
+2025-05-15,Instagram,Comment,ar,الأجهزة الجديدة فخمة يعطيكم العافية,equipment,praise,positive,"The new equipment is fantastic, thank you!"
+2025-05-15,Facebook,Comment,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-05-15,Twitter,Direct Message,ar,متى يوصل مبلغ الاسترداد؟ لي شهر أنتظر ومحد رد علي,freeze_cancel,complaint,negative,When will the refund be received? I've been waiting for a month and no one has responded to me.
+2025-05-14,Twitter,Comment,ar,جيت الساعة ست الصباح ولقيته مقفل مع إن الموقع يقول مفتوح,facility,complaint,negative,"I arrived at 6 AM and found it closed, even though the website says it's open."
+2025-05-14,Facebook,Comment,ar,متى جدول كلاسات الزومبا؟,classes_training,question,neutral,When is the Zumba class schedule?
+2025-05-14,Instagram,Direct Message,en,Which branches have yoga classes for women?,classes_training,question,neutral,
+2025-05-14,Facebook,Comment,en,Where is your nearest branch to the airport?,branches,question,neutral,
+2025-05-14,Instagram,Direct Message,ar,عرض اليوم الوطني ممتاز شكرا لكم,pricing_offers,praise,positive,"Today's National Day offer is excellent, thank you."
+2025-05-13,Facebook,Direct Message,ar,عرض اليوم الوطني ممتاز شكرا لكم,pricing_offers,praise,positive,"Today's National Day offer is excellent, thank you."
+2025-05-13,Twitter,Direct Message,en,Far too many people for such a small gym [user],crowding,complaint,negative,
+2025-05-13,Instagram,Direct Message,ar,متى يكون النادي فاضي؟,opening_hours,question,neutral,When is the gym empty?
+2025-05-12,Facebook,Comment,en,"Your page says 24 hours, but the doors were locked at midnight [number]",opening_hours,complaint,negative,
+2025-05-12,Instagram,Comment,en,After 6 pm it is so packed that I wait 20 minutes for every machine,crowding,complaint,negative,
+2025-05-12,Instagram,Direct Message,en,How much is a yearly membership for students?,pricing_offers,question,neutral,
+2025-05-12,Facebook,Comment,en,Far too many people for such a small gym,crowding,complaint,negative,
+2025-05-12,Instagram,Direct Message,en,Are you hiring trainers at the moment?,jobs,question,neutral,
+2025-05-11,Twitter,Direct Message,en,I would like to apply for the receptionist position,jobs,request,neutral,
+2025-05-11,Instagram,Direct Message,en,I would like to apply for the receptionist position,jobs,request,neutral,
+2025-05-11,Instagram,Direct Message,ar,المسبح مقفل من أسبوعين ومحد يعرف متى يفتح,pool_spa,complaint,negative,The pool has been closed for two weeks and no one knows when it will open.
+2025-05-11,Twitter,Comment,en,The air conditioning has not worked for days [user],facility,complaint,negative,
+2025-05-10,Instagram,Direct Message,en,Good morning everyone,other,other,positive,
+2025-05-10,Facebook,Direct Message,en,The new prices are ridiculous. I used to pay half of that,pricing_offers,complaint,negative,
+2025-05-10,Twitter,Comment,ar,وش الفرق بين الباقات؟,membership,question,neutral,What is the difference between the packages?
+2025-05-10,Facebook,Direct Message,ar,النادي صار مزدحم بعد العروض,crowding,complaint,negative,The gym has become crowded after the promotions.
+2025-05-09,Facebook,Direct Message,ar,هل المسبح مدفأ في الشتاء؟,pool_spa,question,neutral,Is the pool heated in the winter?
+2025-05-09,Instagram,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-05-09,Instagram,Direct Message,en,I sent my CV last month. Where can I see the status?,jobs,question,neutral,
+2025-05-09,Instagram,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-05-09,Instagram,Direct Message,en,Please open a branch in the north of the city [link],branches,request,neutral,
+2025-05-09,Instagram,Direct Message,ar,وش الفرق بين الباقات؟,membership,question,neutral,What is the difference between the packages?
+2025-05-08,Instagram,Direct Message,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-05-08,Instagram,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-05-08,Instagram,Comment,ar,الأسعار صارت غالية جدا مقارنة بالأندية الثانية [user],pricing_offers,complaint,negative,The prices have become very expensive compared to other gyms [user]
+2025-05-08,Instagram,Direct Message,en,What time do you open on Fridays?,opening_hours,question,neutral,
+2025-05-08,Instagram,Comment,en,The showers were dirty and there was no soap,facility,complaint,negative,
+2025-05-08,Facebook,Direct Message,ar,الساونا الجديدة روعة,pool_spa,praise,positive,The new sauna is wonderful.
+2025-05-08,Twitter,Comment,en,Please open earlier on weekends,opening_hours,question,neutral,
+2025-05-08,Twitter,Comment,ar,متى يكون النادي فاضي؟,opening_hours,question,neutral,When is the gym empty?
+2025-05-08,Facebook,Comment,en,The man at reception was rude to me in front of everyone,staff_service,complaint,negative,
+2025-05-08,Twitter,Comment,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-05-07,Instagram,Comment,en,Loved the new sauna. So relaxing after training,pool_spa,praise,positive,
+2025-05-06,Twitter,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-05-06,Instagram,Comment,ar,كيف أغير كلمة المرور؟ [user],app_account,question,neutral,How do I change my password?
+2025-05-06,Twitter,Comment,en,Please send me the invoice for my last payment,billing,question,neutral,
+2025-05-06,Facebook,Direct Message,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-05-06,Instagram,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-05-06,Instagram,Direct Message,ar,السلام عليكم [user],other,other,positive,Hello [user]
+2025-05-06,Instagram,Direct Message,en,Good morning everyone,other,other,positive,
+2025-05-06,Facebook,Direct Message,en,Half of the treadmills have been out of order since last week,equipment,complaint,negative,
+2025-05-06,Facebook,Direct Message,ar,ابي رقم خدمة العملاء لو سمحتم,app_account,question,neutral,Please provide me with the customer service number.
+2025-05-06,Instagram,Comment,ar,عرض اليوم الوطني ممتاز شكرا لكم,pricing_offers,praise,positive,"Today's National Day offer is excellent, thank you."
+2025-05-06,Facebook,Direct Message,ar,اللهم صل على سيدنا محمد,other,other,neutral,May Allah bless our Prophet Muhammad
+2025-05-06,Instagram,Direct Message,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-05-06,Facebook,Comment,ar,الباركود ما يشتغل عند البوابة,app_account,complaint,negative,The barcode isn't working at the gate.
+2025-05-05,Twitter,Comment,ar,الباركود ما يشتغل عند البوابة,app_account,complaint,negative,The barcode isn't working at the gate.
+2025-05-05,Instagram,Direct Message,ar,هل يوجد تقسيط عن طريق تمارا؟ [number],billing,question,neutral,Is there installment payment available through Tamara?
+2025-05-05,Twitter,Direct Message,en,Can I pay in instalments with Tabby?,pricing_offers,question,neutral,
+2025-05-05,Instagram,Comment,en,It is always so clean here. Respect to the cleaning team,facility,praise,positive,
+2025-05-04,Instagram,Direct Message,en,Do you have a leg press at the new place?,equipment,question,neutral,
+2025-05-04,Twitter,Comment,en,Please open a branch in the north of the city [link],branches,request,neutral,
+2025-05-04,Twitter,Direct Message,ar,عرض اليوم الوطني ممتاز شكرا لكم,pricing_offers,praise,positive,"Today's National Day offer is excellent, thank you."
+2025-05-04,Instagram,Comment,ar,ابغى أجمد اشتراكي لمدة شهر بسبب السفر,freeze_cancel,request,neutral,I want to freeze my membership for a month due to travel.
+2025-05-04,Twitter,Direct Message,ar,الساونا الجديدة روعة,pool_spa,praise,positive,The new sauna is wonderful.
+2025-05-04,Instagram,Comment,en,I would like to apply for the receptionist position,jobs,request,neutral,
+2025-05-04,Instagram,Comment,en,The showers were dirty and there was no soap,facility,complaint,negative,
+2025-05-04,Twitter,Comment,en,The Tuesday boxing class is the best part of my week [link],classes_training,praise,positive,
+2025-05-03,Instagram,Comment,en,Please open earlier on weekends [number],opening_hours,question,neutral,
+2025-05-03,Twitter,Comment,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-05-03,Facebook,Comment,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-05-03,Instagram,Direct Message,en,How much is a yearly membership for students?,pricing_offers,question,neutral,
+2025-05-03,Facebook,Comment,ar,موظف الاستقبال تعامله راقي جدا شكرا له,staff_service,praise,positive,"The receptionist was very kind to me, thank you."
+2025-05-03,Instagram,Direct Message,en,Half of the treadmills have been out of order since last week,equipment,complaint,negative,
+2025-05-02,Facebook,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-05-02,Twitter,Comment,ar,متى يكون النادي فاضي؟,opening_hours,question,neutral,When is the gym empty?
+2025-05-02,Twitter,Direct Message,ar,هل الاشتراك يشمل جميع الفروع؟,membership,question,neutral,Does the membership include all branches?
+2025-05-02,Instagram,Comment,ar,وين أقرب فرع لحي النرجس؟,branches,question,neutral,What is the nearest branch in Al Najis?
+2025-05-02,Instagram,Comment,ar,الباركود ما يشتغل عند البوابة,app_account,complaint,negative,The barcode isn't working at the gate.
+2025-05-02,Twitter,Comment,en,It is always so clean here. Respect to the cleaning team,facility,praise,positive,
+2025-05-02,Facebook,Direct Message,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-05-02,Twitter,Direct Message,ar,النادي صار مزدحم بعد العروض,crowding,complaint,negative,The gym has become crowded after the promotions.
+2025-05-02,Instagram,Direct Message,ar,متى تفتحون فرع في تبوك؟,branches,question,neutral,When do you open a branch in Tabuk?
+2025-05-01,Twitter,Direct Message,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-05-01,Twitter,Comment,en,Loved the new sauna. So relaxing after training,pool_spa,praise,positive,
+2025-05-01,Facebook,Comment,ar,نتمنى فرع نسائي في الأحساء,branches,request,neutral,I wish there was a women's branch in Al-Ahsa.
+2025-05-01,Twitter,Direct Message,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-05-01,Twitter,Comment,en,Can I transfer the rest of my membership to my brother?,membership,request,neutral,
+2025-05-01,Instagram,Comment,en,The new prices are ridiculous. I used to pay half of that,pricing_offers,complaint,negative,
+2025-05-01,Facebook,Comment,ar,عرض اليوم الوطني ممتاز شكرا لكم,pricing_offers,praise,positive,"Today's National Day offer is excellent, thank you."
+2025-05-01,Twitter,Comment,ar,النادي صار مزدحم بعد العروض,crowding,complaint,negative,The gym has become crowded after the promotions.
+2025-05-01,Facebook,Comment,en,After 6 pm it is so packed that I wait 20 minutes for every machine,crowding,complaint,negative,
+2025-04-30,Twitter,Comment,en,After 6 pm it is so packed that I wait 20 minutes for every machine,crowding,complaint,negative,
+2025-04-29,Instagram,Comment,en,The new prices are ridiculous. I used to pay half of that,pricing_offers,complaint,negative,
+2025-04-29,Instagram,Comment,ar,عرض اليوم الوطني ممتاز شكرا لكم,pricing_offers,praise,positive,"Today's National Day offer is excellent, thank you."
+2025-04-28,Facebook,Comment,en,Where is your nearest branch to the airport? [number],branches,question,neutral,
+2025-04-28,Twitter,Direct Message,en,Can I pay in instalments with Tabby?,pricing_offers,question,neutral,
+2025-04-28,Instagram,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-04-28,Instagram,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-04-28,Twitter,Direct Message,en,Come with me tomorrow,other,other,neutral,
+2025-04-28,Instagram,Comment,en,What time do you open on Fridays?,opening_hours,question,neutral,
+2025-04-27,Twitter,Direct Message,ar,التطبيق يعلق وما أقدر أسجل دخول,app_account,question,negative,The app is crashing and I can't log in.
+2025-04-26,Twitter,Direct Message,en,Can I bring a guest with me?,classes_training,question,neutral,
+2025-04-26,Instagram,Direct Message,ar,عرض اليوم الوطني ممتاز شكرا لكم,pricing_offers,praise,positive,"Today's National Day offer is excellent, thank you."
+2025-04-26,Instagram,Direct Message,en,What is the quietest time to come? [user],opening_hours,question,neutral,
+2025-04-26,Instagram,Direct Message,en,Does the basic membership include all branches?,membership,question,neutral,
+2025-04-25,Facebook,Comment,ar,متى جدول كلاسات الزومبا؟,classes_training,question,neutral,When is the Zumba class schedule?
+2025-04-25,Twitter,Comment,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-04-25,Instagram,Comment,ar,عرض اليوم الوطني ممتاز شكرا لكم,pricing_offers,praise,positive,"Today's National Day offer is excellent, thank you."
+2025-04-25,Twitter,Direct Message,en,"Your page says 24 hours, but the doors were locked at midnight",opening_hours,complaint,negative,
+2025-04-25,Instagram,Direct Message,en,Please open a branch in the north of the city [user],branches,request,neutral,
+2025-04-24,Instagram,Direct Message,ar,عرض اليوم الوطني ممتاز شكرا لكم,pricing_offers,praise,positive,"Today's National Day offer is excellent, thank you."
+2025-04-24,Twitter,Direct Message,en,Please open earlier on weekends [link],opening_hours,request,neutral,
+2025-04-24,Twitter,Comment,ar,الساونا الجديدة روعة,pool_spa,praise,positive,The new sauna is wonderful.
+2025-04-24,Twitter,Direct Message,en,Half of the treadmills have been out of order since last week,equipment,complaint,negative,
+2025-04-24,Twitter,Comment,en,The app crashes every time I try to book [number],app_account,complaint,negative,
+2025-04-23,Instagram,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-04-23,Twitter,Direct Message,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-04-23,Instagram,Direct Message,en,After 6 pm it is so packed that I wait 20 minutes for every machine,crowding,complaint,negative,
+2025-04-23,Facebook,Direct Message,en,Loved the new sauna. So relaxing after training,pool_spa,praise,positive,
+2025-04-23,Twitter,Comment,ar,التطبيق يعلق وما أقدر أسجل دخول,app_account,question,negative,The app is crashing and I can't log in.
+2025-04-23,Twitter,Comment,ar,ابغى أقدم على وظيفة مدرب,jobs,request,neutral,I want to apply for a trainer position
+2025-04-23,Instagram,Comment,ar,الأسعار صارت غالية جدا مقارنة بالأندية الثانية,pricing_offers,complaint,negative,The prices have become very expensive compared to other gyms.
+2025-04-23,Instagram,Direct Message,en,Are you hiring trainers at the moment?,jobs,question,neutral,
+2025-04-22,Twitter,Comment,ar,ارجو إرسال الفاتورة على الإيميل [link],billing,request,neutral,Please send the invoice to the email [link]
+2025-04-22,Instagram,Direct Message,ar,نبي حصص بيلاتس في الفترة المسائية,classes_training,question,neutral,I want pilates classes in the evening.
+2025-04-22,Instagram,Direct Message,en,The man at reception was rude to me in front of everyone,staff_service,complaint,negative,
+2025-04-22,Twitter,Comment,ar,المسبح مقفل من أسبوعين ومحد يعرف متى يفتح,pool_spa,complaint,negative,The pool has been closed for two weeks and no one knows when it will open.
+2025-04-21,Facebook,Direct Message,ar,الكلاس دايم محجوز وما نلقى مكان,classes_training,complaint,negative,The class is fully booked and we can't find a place.
+2025-04-21,Twitter,Direct Message,ar,ابغى أجمد اشتراكي لمدة شهر بسبب السفر,freeze_cancel,request,neutral,I want to freeze my membership for a month due to travel.
+2025-04-21,Twitter,Direct Message,en,You closed the only women's branch in our area,branches,complaint,negative,
+2025-04-21,Facebook,Comment,ar,هل المسبح مدفأ في الشتاء؟,pool_spa,question,neutral,Is the pool heated in the winter?
+2025-04-21,Instagram,Direct Message,en,You are simply the best! Thank you,other,praise,positive,
+2025-04-21,Instagram,Comment,ar,زحمة مو طبيعية المغرب وما تلقى جهاز فاضي,crowding,complaint,negative,It's extremely crowded in the Marrakech branch and you can't find an empty machine.
+2025-04-21,Twitter,Comment,ar,ممكن توفرون أوزان أثقل؟,equipment,question,neutral,Could you provide heavier weights?
+2025-04-21,Facebook,Direct Message,ar,موظف الاستقبال تعامله راقي جدا شكرا له,staff_service,praise,positive,"The receptionist was very kind to me, thank you."
+2025-04-21,Instagram,Comment,en,Can I transfer the rest of my membership to my brother?,membership,request,neutral,
+2025-04-20,Instagram,Comment,en,Please open earlier on weekends,opening_hours,question,neutral,
+2025-04-20,Facebook,Direct Message,en,Please send me the invoice for my last payment,billing,question,neutral,
+2025-04-20,Twitter,Comment,ar,بكم الاشتراك السنوي؟ [user],pricing_offers,question,neutral,What is the annual membership fee?
+2025-04-20,Instagram,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-04-20,Instagram,Direct Message,en,I would like to apply for the receptionist position,jobs,request,neutral,
+2025-04-20,Twitter,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-04-19,Instagram,Direct Message,ar,السلام عليكم,other,other,neutral,Peace be upon you
+2025-04-19,Instagram,Direct Message,ar,الساونا الجديدة روعة,pool_spa,praise,positive,The new sauna is wonderful.
+2025-04-19,Twitter,Direct Message,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-04-18,Instagram,Comment,en,Is the national day offer still valid? [user],pricing_offers,question,neutral,
+2025-04-18,Instagram,Direct Message,ar,متى تفتحون فرع في تبوك؟ [number],branches,question,neutral,When do you open a branch in Tabuk?
+2025-04-18,Instagram,Direct Message,en,You are simply the best! Thank you,other,praise,positive,
+2025-04-18,Instagram,Comment,en,You closed the only women's branch in our area,branches,complaint,negative,
+2025-04-18,Instagram,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-04-18,Instagram,Comment,en,I cancelled three weeks ago and still have no refund. This is unacceptable,freeze_cancel,complaint,negative,
+2025-04-18,Twitter,Direct Message,en,The showers were dirty and there was no soap [user],facility,complaint,negative,
+2025-04-18,Facebook,Direct Message,ar,موظف الاستقبال تعامله راقي جدا شكرا له,staff_service,praise,positive,"The receptionist was very kind to me, thank you."
+2025-04-17,Facebook,Direct Message,ar,نبي حصص بيلاتس في الفترة المسائية,classes_training,question,neutral,I want pilates classes in the evening.
+2025-04-17,Twitter,Direct Message,en,The new version of the app is so much faster. Nice work,other,praise,positive,
+2025-04-17,Facebook,Comment,ar,اللهم صل على سيدنا محمد,other,other,neutral,May Allah bless our Prophet Muhammad
+2025-04-17,Facebook,Comment,ar,نتمنى فرع نسائي في الأحساء,branches,request,neutral,I wish there was a women's branch in Al-Ahsa.
+2025-04-17,Twitter,Direct Message,ar,الباركود ما يشتغل عند البوابة,app_account,complaint,negative,The barcode isn't working at the gate.
+2025-04-16,Facebook,Direct Message,ar,جهاز الصدر خربان من شهر ولا أحد صلحه,equipment,complaint,negative,The chest press machine is broken for a month and no one has fixed it.
+2025-04-16,Instagram,Direct Message,ar,بكم الاشتراك السنوي؟,pricing_offers,question,neutral,What is the annual membership fee?
+2025-04-16,Instagram,Direct Message,ar,شكرا لكم على كل شي,other,praise,positive,Thank you for everything.
+2025-04-16,Instagram,Comment,en,Can I pay in instalments with Tabby?,pricing_offers,question,neutral,
+2025-04-16,Facebook,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-04-15,Instagram,Direct Message,en,Which branches have yoga classes for women?,classes_training,question,neutral,
+2025-04-15,Twitter,Comment,en,After 6 pm it is so packed that I wait 20 minutes for every machine,crowding,complaint,negative,
+2025-04-15,Twitter,Direct Message,ar,هل الاشتراك يشمل جميع الفروع؟,membership,question,neutral,Does the membership include all branches?
+2025-04-15,Instagram,Comment,ar,المسبح مقفل من أسبوعين ومحد يعرف متى يفتح,pool_spa,complaint,negative,The pool has been closed for two weeks and no one knows when it will open.
+2025-04-14,Instagram,Direct Message,en,Are you hiring trainers at the moment?,jobs,question,neutral,
+2025-04-14,Twitter,Comment,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-04-14,Instagram,Comment,ar,كيف أغير كلمة المرور؟,app_account,question,neutral,How do I change my password?
+2025-04-14,Facebook,Direct Message,ar,جهاز الصدر خربان من شهر ولا أحد صلحه,equipment,complaint,negative,The chest press machine is broken for a month and no one has fixed it.
+2025-04-14,Twitter,Comment,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-04-14,Instagram,Comment,en,I have called customer service five times and nobody picks up,staff_service,complaint,negative,
+2025-04-14,Instagram,Direct Message,ar,جيت الساعة ست الصباح ولقيته مقفل مع إن الموقع يقول مفتوح,facility,complaint,negative,"I arrived at 6 AM and found it closed, even though the website says it's open."
+2025-04-14,Facebook,Comment,en,How much is a yearly membership for students?,pricing_offers,question,neutral,
+2025-04-14,Facebook,Direct Message,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-04-13,Twitter,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-04-13,Twitter,Direct Message,ar,عرض اليوم الوطني ممتاز شكرا لكم,pricing_offers,praise,positive,"Today's National Day offer is excellent, thank you."
+2025-04-13,Instagram,Direct Message,en,The man at reception was rude to me in front of everyone,staff_service,complaint,negative,
+2025-04-13,Twitter,Comment,ar,النادي نظيف ومرتب ما شاء الله,facility,praise,positive,"The gym is clean and well-maintained, may God bless."
+2025-04-13,Instagram,Comment,en,How do I change the phone number on my account?,app_account,question,neutral,
+2025-04-13,Instagram,Direct Message,ar,متى يكون النادي فاضي؟ [number],opening_hours,question,neutral,When is the gym empty? [number]
+2025-04-12,Twitter,Comment,ar,متى جدول كلاسات الزومبا؟,classes_training,question,neutral,When is the Zumba class schedule?
+2025-04-12,Facebook,Comment,en,Come with me tomorrow [link],other,other,neutral,
+2025-04-12,Twitter,Direct Message,en,The new prices are ridiculous. I used to pay half of that,pricing_offers,complaint,negative,
+2025-04-12,Facebook,Comment,ar,وش الفرق بين الباقات؟,membership,question,neutral,What is the difference between the packages?
+2025-04-12,Instagram,Direct Message,en,"Your page says 24 hours, but the doors were locked at midnight",opening_hours,complaint,negative,
+2025-04-11,Twitter,Direct Message,ar,الساونا الجديدة روعة,pool_spa,praise,positive,The new sauna is wonderful.
+2025-04-11,Twitter,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-04-11,Instagram,Direct Message,en,Please open earlier on weekends,opening_hours,question,neutral,
+2025-04-11,Twitter,Direct Message,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-04-11,Instagram,Direct Message,ar,كم مرة أقدر أجمد الاشتراك في السنة؟,freeze_cancel,question,neutral,How many times can I freeze my membership per year?
+2025-04-11,Instagram,Comment,en,The man at reception was rude to me in front of everyone,staff_service,complaint,negative,
+2025-04-11,Twitter,Direct Message,ar,جيت الساعة ست الصباح ولقيته مقفل مع إن الموقع يقول مفتوح [user],branches,complaint,negative,"I arrived at 6 AM and found it closed, even though the website says it's open."
+2025-04-11,Instagram,Comment,ar,ابغى أجمد اشتراكي لمدة شهر بسبب السفر,freeze_cancel,request,neutral,I want to freeze my membership for a month due to travel.
+2025-04-11,Instagram,Comment,ar,شكرا لكم على كل شي,other,praise,positive,Thank you for everything.
+2025-04-11,Instagram,Direct Message,ar,ابغى أقدم على وظيفة مدرب,jobs,request,neutral,I want to apply for a trainer position
+2025-04-11,Twitter,Direct Message,ar,الأجهزة الجديدة فخمة يعطيكم العافية,equipment,praise,positive,"The new equipment is fantastic, thank you!"
+2025-04-11,Instagram,Direct Message,ar,نبي حصص بيلاتس في الفترة المسائية,classes_training,question,neutral,I want pilates classes in the evening.
+2025-04-10,Facebook,Direct Message,ar,السلام عليكم,other,other,neutral,Peace be upon you
+2025-04-10,Twitter,Direct Message,en,Is the national day offer still valid?,pricing_offers,question,neutral,
+2025-04-10,Twitter,Direct Message,ar,زحمة مو طبيعية المغرب وما تلقى جهاز فاضي,crowding,complaint,negative,It's extremely crowded in the Marrakech branch and you can't find an empty machine.
+2025-04-09,Twitter,Direct Message,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-04-09,Twitter,Direct Message,en,Please open earlier on weekends,opening_hours,question,neutral,
+2025-04-09,Twitter,Comment,ar,هل يوجد تقسيط عن طريق تمارا؟ [number],billing,question,neutral,Is there installment payment available through Tamara?
+2025-04-09,Twitter,Comment,en,The new prices are ridiculous. I used to pay half of that,pricing_offers,complaint,negative,
+2025-04-08,Instagram,Comment,ar,النادي نظيف ومرتب ما شاء الله [link],facility,praise,positive,"The gym is clean and well-maintained, may God bless it [link]"
+2025-04-08,Instagram,Direct Message,en,The showers were dirty and there was no soap,facility,complaint,negative,
+2025-04-08,Facebook,Direct Message,ar,ابغى أقدم على وظيفة مدرب,jobs,request,neutral,I want to apply for a trainer position
+2025-04-08,Twitter,Comment,ar,جيت الساعة ست الصباح ولقيته مقفل مع إن الموقع يقول مفتوح,facility,complaint,negative,"I arrived at 6 AM and found it closed, even though the website says it's open."
+2025-04-08,Instagram,Comment,en,The new prices are ridiculous. I used to pay half of that [link],pricing_offers,complaint,negative,
+2025-04-08,Instagram,Comment,en,You closed the only women's branch in our area,branches,complaint,negative,
+2025-04-08,Instagram,Comment,ar,السلام عليكم [link],other,other,neutral,Hello [link]
+2025-04-07,Instagram,Direct Message,en,Where is your nearest branch to the airport?,branches,question,neutral,
+2025-04-07,Instagram,Direct Message,ar,السلام عليكم,other,other,neutral,Peace be upon you
+2025-04-07,Facebook,Direct Message,en,The new prices are ridiculous. I used to pay half of that,pricing_offers,complaint,negative,
+2025-04-07,Instagram,Comment,en,Are you hiring trainers at the moment?,jobs,question,neutral,
+2025-04-07,Facebook,Direct Message,en,Which branches have yoga classes for women? [link],classes_training,question,neutral,
+2025-04-06,Instagram,Direct Message,en,"Your page says 24 hours, but the doors were locked at midnight",opening_hours,complaint,negative,
+2025-04-06,Instagram,Direct Message,ar,السلام عليكم,other,other,neutral,Peace be upon you
+2025-04-06,Instagram,Comment,en,You closed the only women's branch in our area [user],branches,complaint,negative,
+2025-04-06,Twitter,Comment,en,The new prices are ridiculous. I used to pay half of that [number],pricing_offers,complaint,negative,
+2025-04-06,Instagram,Comment,en,My personal training session was cancelled at the last minute again,classes_training,complaint,negative,
+2025-04-06,Instagram,Direct Message,en,I would like to apply for the receptionist position,jobs,request,neutral,
+2025-04-06,Instagram,Direct Message,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-04-05,Instagram,Comment,en,Come with me tomorrow,other,other,neutral,
+2025-04-05,Instagram,Direct Message,ar,الأجهزة الجديدة فخمة يعطيكم العافية,equipment,praise,positive,"The new equipment is fantastic, thank you!"
+2025-04-05,Facebook,Direct Message,en,Are you hiring trainers at the moment?,jobs,question,neutral,
+2025-04-05,Instagram,Comment,en,The man at reception was rude to me in front of everyone,staff_service,complaint,negative,
+2025-04-05,Twitter,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-04-05,Instagram,Comment,en,Half of the treadmills have been out of order since last week,equipment,complaint,negative,
+2025-04-05,Instagram,Comment,ar,المسبح مقفل من أسبوعين ومحد يعرف متى يفتح,pool_spa,complaint,negative,The pool has been closed for two weeks and no one knows when it will open.
+2025-04-04,Instagram,Direct Message,en,Can I bring a guest with me?,classes_training,question,neutral,
+2025-04-04,Instagram,Direct Message,en,Please renew my subscription starting next month,membership,request,neutral,
+2025-04-04,Instagram,Comment,ar,هل فيه مواقف سيارات؟,branches,question,neutral,Are there parking spaces?
+2025-04-04,Facebook,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-04-04,Instagram,Direct Message,ar,ياليت تمددون الدوام يوم الجمعة,opening_hours,question,neutral,Could you extend the opening hours on Friday?
+2025-04-04,Twitter,Direct Message,ar,التطبيق يعلق وما أقدر أسجل دخول,app_account,question,negative,The app is crashing and I can't log in.
+2025-04-04,Facebook,Direct Message,ar,التطبيق يعلق وما أقدر أسجل دخول,app_account,question,negative,The app is crashing and I can't log in.
+2025-04-03,Facebook,Direct Message,ar,انسحب المبلغ مرتين من حسابي وللحين ما رجع,billing,complaint,negative,The amount was debited twice from my account and it hasn't been refunded yet.
+2025-04-03,Instagram,Direct Message,ar,متى يكون النادي فاضي؟ [link],opening_hours,question,neutral,When is the gym empty?
+2025-04-03,Instagram,Direct Message,en,Half of the treadmills have been out of order since last week,equipment,complaint,negative,
+2025-04-03,Instagram,Comment,ar,المسبح مقفل من أسبوعين ومحد يعرف متى يفتح,pool_spa,complaint,negative,The pool has been closed for two weeks and no one knows when it will open.
+2025-04-03,Facebook,Comment,en,The showers were dirty and there was no soap,facility,complaint,negative,
+2025-04-03,Facebook,Direct Message,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-04-03,Instagram,Comment,en,Where is your nearest branch to the airport?,branches,question,neutral,
+2025-04-02,Twitter,Direct Message,en,The new prices are ridiculous. I used to pay half of that,pricing_offers,complaint,negative,
+2025-04-02,Facebook,Comment,en,Please open earlier on weekends,opening_hours,question,neutral,
+2025-04-02,Facebook,Direct Message,en,"Your page says 24 hours, but the doors were locked at midnight",opening_hours,complaint,negative,
+2025-04-02,Facebook,Direct Message,en,Far too many people for such a small gym [user],crowding,complaint,negative,
+2025-04-02,Instagram,Comment,en,Can I pay in instalments with Tabby?,pricing_offers,question,neutral,
+2025-04-02,Twitter,Direct Message,en,Please open a branch in the north of the city [user],branches,request,neutral,
+2025-04-02,Instagram,Comment,ar,كيف أغير كلمة المرور؟,app_account,question,neutral,How do I change my password?
+2025-04-02,Twitter,Comment,en,The showers were dirty and there was no soap,facility,complaint,negative,
+2025-04-02,Instagram,Direct Message,ar,نتمنى فرع نسائي في الأحساء,branches,request,neutral,I wish there was a women's branch in Al-Ahsa.
+2025-04-01,Facebook,Comment,en,Are you hiring trainers at the moment?,jobs,question,neutral,
+2025-04-01,Facebook,Comment,ar,جيت الساعة ست الصباح ولقيته مقفل مع إن الموقع يقول مفتوح,facility,complaint,negative,"I arrived at 6 AM and found it closed, even though the website says it's open."
+2025-04-01,Twitter,Comment,en,Please open a branch in the north of the city [link],branches,request,neutral,
+2025-04-01,Twitter,Direct Message,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-04-01,Instagram,Direct Message,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-04-01,Facebook,Direct Message,en,After 6 pm it is so packed that I wait 20 minutes for every machine,crowding,complaint,negative,
+2025-04-01,Twitter,Comment,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-04-01,Twitter,Comment,ar,ممكن توفرون أوزان أثقل؟,equipment,question,neutral,Could you provide heavier weights?
+2025-03-31,Instagram,Direct Message,en,The new prices are ridiculous. I used to pay half of that,pricing_offers,complaint,negative,
+2025-03-31,Twitter,Comment,en,Please open earlier on weekends,opening_hours,question,neutral,
+2025-03-31,Twitter,Comment,en,I sent my CV last month. Where can I see the status?,jobs,question,neutral,
+2025-03-31,Instagram,Direct Message,ar,وين أقرب فرع لحي النرجس؟,branches,question,neutral,What is the nearest branch in Al Najis?
+2025-03-31,Instagram,Direct Message,en,The man at reception was rude to me in front of everyone,staff_service,complaint,negative,
+2025-03-31,Twitter,Direct Message,en,Can I transfer the rest of my membership to my brother?,membership,request,neutral,
+2025-03-31,Facebook,Direct Message,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-03-30,Instagram,Direct Message,en,Do you have a leg press at the new place?,equipment,question,neutral,
+2025-03-30,Instagram,Direct Message,en,I would like to apply for the receptionist position,jobs,request,neutral,
+2025-03-30,Instagram,Comment,en,Please open earlier on weekends,opening_hours,question,neutral,
+2025-03-30,Instagram,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-03-30,Instagram,Direct Message,en,The showers were dirty and there was no soap [link],facility,complaint,negative,
+2025-03-29,Twitter,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-03-29,Facebook,Comment,en,Half of the treadmills have been out of order since last week,equipment,complaint,negative,
+2025-03-29,Twitter,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-03-29,Facebook,Direct Message,en,The air conditioning has not worked for days [link],facility,complaint,negative,
+2025-03-29,Instagram,Comment,en,I sent my CV last month. Where can I see the status?,jobs,question,neutral,
+2025-03-29,Instagram,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-03-28,Twitter,Direct Message,ar,متى يكون النادي فاضي؟,opening_hours,question,neutral,When is the gym empty?
+2025-03-28,Instagram,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-03-28,Instagram,Comment,en,I would like to apply for the receptionist position,jobs,request,neutral,
+2025-03-28,Instagram,Comment,ar,عرض اليوم الوطني ممتاز شكرا لكم,pricing_offers,praise,positive,"Today's National Day offer is excellent, thank you."
+2025-03-28,Twitter,Comment,ar,جهاز الصدر خربان من شهر ولا أحد صلحه,equipment,complaint,negative,The chest press machine is broken for a month and no one has fixed it.
+2025-03-27,Twitter,Comment,en,You are simply the best! Thank you,other,praise,positive,
+2025-03-27,Instagram,Comment,en,Please renew my subscription starting next month,membership,request,neutral,
+2025-03-27,Instagram,Comment,ar,عرض اليوم الوطني ممتاز شكرا لكم,pricing_offers,praise,positive,"Today's National Day offer is excellent, thank you."
+2025-03-27,Twitter,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-03-27,Instagram,Comment,ar,هل الاشتراك يشمل جميع الفروع؟ [link],membership,question,neutral,Does the membership include all branches?
+2025-03-27,Facebook,Direct Message,ar,النادي صار مزدحم بعد العروض,crowding,complaint,negative,The gym has become crowded after the promotions.
+2025-03-27,Instagram,Direct Message,ar,ممكن توفرون أوزان أثقل؟,equipment,question,neutral,Could you provide heavier weights?
+2025-03-27,Twitter,Direct Message,ar,جهاز الصدر خربان من شهر ولا أحد صلحه,equipment,complaint,negative,The chest press machine is broken for a month and no one has fixed it.
+2025-03-27,Facebook,Direct Message,en,Please renew my subscription starting next month,membership,request,neutral,
+2025-03-27,Instagram,Comment,en,How do I change the phone number on my account?,app_account,question,neutral,
+2025-03-26,Twitter,Direct Message,ar,موظف الاستقبال تعامله راقي جدا شكرا له,staff_service,praise,positive,"The receptionist was very kind to me, thank you."
+2025-03-26,Facebook,Direct Message,ar,السلام عليكم,other,other,neutral,Peace be upon you
+2025-03-26,Twitter,Direct Message,ar,جيت الساعة ست الصباح ولقيته مقفل مع إن الموقع يقول مفتوح,facility,complaint,negative,"I arrived at 6 AM and found it closed, even though the website says it's open."
+2025-03-26,Facebook,Comment,ar,متى يكون النادي فاضي؟ [number],opening_hours,question,neutral,When is the gym empty? [number]
+2025-03-26,Facebook,Comment,ar,كم مرة أقدر أجمد الاشتراك في السنة؟,freeze_cancel,question,neutral,How many times can I freeze my membership per year?
+2025-03-26,Facebook,Direct Message,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-03-26,Instagram,Direct Message,en,Can I transfer the rest of my membership to my brother?,membership,request,neutral,
+2025-03-25,Twitter,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-03-25,Instagram,Comment,ar,كم مرة أقدر أجمد الاشتراك في السنة؟ [number],freeze_cancel,question,neutral,How many times can I freeze my membership per year?
+2025-03-25,Twitter,Comment,ar,السلام عليكم,other,other,neutral,Peace be upon you
+2025-03-25,Instagram,Direct Message,en,Please open earlier on weekends [user],opening_hours,question,neutral,
+2025-03-25,Instagram,Comment,en,Please open earlier on weekends,opening_hours,question,neutral,
+2025-03-25,Instagram,Comment,en,You charged my card twice this month and nobody can explain why,billing,complaint,negative,
+2025-03-25,Twitter,Comment,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-03-25,Instagram,Comment,ar,اللهم صل على سيدنا محمد,other,other,neutral,May Allah bless our Prophet Muhammad
+2025-03-25,Twitter,Comment,ar,جيت الساعة ست الصباح ولقيته مقفل مع إن الموقع يقول مفتوح,facility,complaint,negative,"I arrived at 6 AM and found it closed, even though the website says it's open."
+2025-03-24,Twitter,Direct Message,en,Half of the treadmills have been out of order since last week,equipment,complaint,negative,
+2025-03-24,Instagram,Direct Message,en,The new version of the app is so much faster. Nice work,other,praise,positive,
+2025-03-24,Instagram,Comment,en,Please send me the invoice for my last payment,billing,question,neutral,
+2025-03-24,Instagram,Comment,ar,النادي صار مزدحم بعد العروض,crowding,complaint,negative,The gym has become crowded after the promotions.
+2025-03-24,Facebook,Comment,ar,ابي رقم خدمة العملاء لو سمحتم,app_account,question,neutral,Please provide me with the customer service number.
+2025-03-24,Instagram,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-03-24,Instagram,Direct Message,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-03-23,Twitter,Comment,en,Where is your nearest branch to the airport?,branches,question,neutral,
+2025-03-23,Facebook,Comment,en,Please open earlier on weekends,opening_hours,question,neutral,
+2025-03-23,Facebook,Direct Message,ar,عرض اليوم الوطني ممتاز شكرا لكم,pricing_offers,praise,positive,"Today's National Day offer is excellent, thank you."
+2025-03-23,Twitter,Direct Message,ar,الساونا الجديدة روعة,pool_spa,praise,positive,The new sauna is wonderful.
+2025-03-23,Facebook,Comment,en,Please renew my subscription starting next month,membership,request,neutral,
+2025-03-23,Instagram,Comment,en,I sent my CV last month. Where can I see the status?,jobs,question,neutral,
+2025-03-23,Instagram,Comment,en,Please open earlier on weekends,opening_hours,question,neutral,
+2025-03-23,Instagram,Direct Message,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-03-22,Instagram,Direct Message,ar,جهاز الصدر خربان من شهر ولا أحد صلحه [link],equipment,complaint,negative,The chest press machine is broken for a month and no one has fixed it [link]
+2025-03-22,Facebook,Direct Message,en,The new prices are ridiculous. I used to pay half of that,pricing_offers,complaint,negative,
+2025-03-22,Instagram,Direct Message,ar,المسبح مقفل من أسبوعين ومحد يعرف متى يفتح,pool_spa,complaint,negative,The pool has been closed for two weeks and no one knows when it will open.
+2025-03-22,Twitter,Comment,en,Is the national day offer still valid?,pricing_offers,question,neutral,
+2025-03-22,Instagram,Comment,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-03-22,Facebook,Direct Message,en,How much is a yearly membership for students? [number],pricing_offers,question,neutral,
+2025-03-22,Twitter,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-03-22,Instagram,Comment,en,Do you have a leg press at the new place?,equipment,question,neutral,
+2025-03-21,Twitter,Direct Message,en,Please open earlier on weekends,opening_hours,question,neutral,
+2025-03-21,Instagram,Comment,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-03-21,Twitter,Direct Message,ar,هل الاشتراك يشمل جميع الفروع؟,membership,question,neutral,Does the membership include all branches?
+2025-03-21,Instagram,Direct Message,en,How do I change the phone number on my account?,app_account,question,neutral,
+2025-03-21,Instagram,Direct Message,en,You closed the only women's branch in our area [link],branches,complaint,negative,
+2025-03-21,Facebook,Direct Message,en,Please open earlier on weekends,opening_hours,question,neutral,
+2025-03-21,Instagram,Direct Message,ar,هل الاشتراك يشمل جميع الفروع؟,membership,question,neutral,Does the membership include all branches?
+2025-03-21,Instagram,Comment,ar,وش الفرق بين الباقات؟,membership,question,neutral,What is the difference between the packages?
+2025-03-21,Twitter,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-03-21,Instagram,Comment,en,The app crashes every time I try to book,app_account,complaint,negative,
+2025-03-21,Twitter,Direct Message,en,It is always so clean here. Respect to the cleaning team,facility,praise,positive,
+2025-03-21,Twitter,Direct Message,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-03-21,Instagram,Comment,ar,عرض اليوم الوطني ممتاز شكرا لكم,pricing_offers,praise,positive,"Today's National Day offer is excellent, thank you."
+2025-03-20,Twitter,Comment,en,I would like to apply for the receptionist position,jobs,request,neutral,
+2025-03-20,Instagram,Direct Message,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-03-20,Twitter,Comment,en,Please renew my subscription starting next month,membership,request,neutral,
+2025-03-20,Instagram,Comment,ar,ممكن توفرون أوزان أثقل؟,equipment,question,neutral,Could you provide heavier weights?
+2025-03-20,Twitter,Comment,en,The new prices are ridiculous. I used to pay half of that,pricing_offers,complaint,negative,
+2025-03-20,Twitter,Direct Message,en,The new version of the app is so much faster. Nice work,other,praise,positive,
+2025-03-20,Instagram,Direct Message,en,Half of the treadmills have been out of order since last week,equipment,complaint,negative,
+2025-03-20,Instagram,Direct Message,en,Are you hiring trainers at the moment?,jobs,question,neutral,
+2025-03-19,Facebook,Comment,en,What time do you open on Fridays?,opening_hours,question,neutral,
+2025-03-19,Instagram,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-03-19,Facebook,Comment,ar,موظف الاستقبال تعامله راقي جدا شكرا له,staff_service,praise,positive,"The receptionist was very kind to me, thank you."
+2025-03-19,Twitter,Comment,ar,الأسعار صارت غالية جدا مقارنة بالأندية الثانية,pricing_offers,complaint,negative,The prices have become very expensive compared to other gyms.
+2025-03-19,Facebook,Direct Message,ar,وين أرسل السيرة الذاتية؟,jobs,question,neutral,Where do I send my resume?
+2025-03-18,Facebook,Direct Message,ar,جيت الساعة ست الصباح ولقيته مقفل مع إن الموقع يقول مفتوح,facility,complaint,negative,"I arrived at 6 AM and found it closed, even though the website says it's open."
+2025-03-18,Instagram,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-03-18,Facebook,Direct Message,en,Half of the treadmills have been out of order since last week [user],equipment,complaint,negative,
+2025-03-18,Instagram,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-03-18,Facebook,Direct Message,ar,عرض اليوم الوطني ممتاز شكرا لكم,pricing_offers,praise,positive,"Today's National Day offer is excellent, thank you."
+2025-03-18,Twitter,Direct Message,ar,متى يكون النادي فاضي؟,opening_hours,question,neutral,When is the gym empty?
+2025-03-18,Instagram,Comment,ar,جهاز الصدر خربان من شهر ولا أحد صلحه,equipment,complaint,negative,The chest press machine is broken for a month and no one has fixed it.
+2025-03-18,Twitter,Direct Message,ar,الأسعار صارت غالية جدا مقارنة بالأندية الثانية,pricing_offers,complaint,negative,The prices have become very expensive compared to other gyms.
+2025-03-18,Instagram,Comment,en,Are you hiring trainers at the moment?,jobs,question,neutral,
+2025-03-18,Instagram,Direct Message,ar,بكم الاشتراك السنوي؟,pricing_offers,question,neutral,What is the annual membership fee?
+2025-03-18,Facebook,Comment,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-03-17,Twitter,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-03-17,Facebook,Direct Message,ar,التطبيق يعلق وما أقدر أسجل دخول,app_account,question,negative,The app is crashing and I can't log in.
+2025-03-17,Facebook,Direct Message,en,Can I bring a guest with me?,classes_training,question,neutral,
+2025-03-17,Facebook,Direct Message,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-03-17,Facebook,Direct Message,en,After 6 pm it is so packed that I wait 20 minutes for every machine [link],crowding,complaint,negative,
+2025-03-17,Instagram,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-03-16,Instagram,Comment,ar,كم ساعات الدوام في رمضان؟,opening_hours,question,neutral,What are the opening hours during Ramadan?
+2025-03-16,Instagram,Direct Message,en,The new prices are ridiculous. I used to pay half of that,pricing_offers,complaint,negative,
+2025-03-16,Instagram,Direct Message,ar,شكرا لكم على كل شي,other,praise,positive,Thank you for everything.
+2025-03-16,Facebook,Comment,ar,هل المسبح مدفأ في الشتاء؟,pool_spa,question,neutral,Is the pool heated in the winter?
+2025-03-16,Twitter,Comment,ar,متى يكون النادي فاضي؟ [link],opening_hours,question,neutral,When is the gym empty?
+2025-03-16,Instagram,Direct Message,en,The Tuesday boxing class is the best part of my week,classes_training,praise,positive,
+2025-03-16,Instagram,Direct Message,ar,متى يوصل مبلغ الاسترداد؟ لي شهر أنتظر ومحد رد علي,freeze_cancel,complaint,negative,When will the refund be received? I've been waiting for a month and no one has responded to me.
+2025-03-16,Instagram,Direct Message,ar,السلام عليكم [number],other,other,neutral,Hello [number]
+2025-03-15,Twitter,Direct Message,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-03-15,Instagram,Direct Message,ar,هل يوجد تقسيط عن طريق تمارا؟,billing,question,neutral,Is there installment payment available through Tamara?
+2025-03-15,Twitter,Direct Message,ar,هل فيه مواقف سيارات؟,branches,question,neutral,Are there parking spaces?
+2025-03-15,Instagram,Direct Message,ar,شكرا لكم على كل شي [number],other,praise,positive,Thank you for everything [number]
+2025-03-15,Twitter,Direct Message,en,The showers were dirty and there was no soap,facility,complaint,negative,
+2025-03-15,Instagram,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-03-15,Twitter,Comment,ar,النادي صار مزدحم بعد العروض,crowding,complaint,negative,The gym has become crowded after the promotions.
+2025-03-15,Instagram,Comment,en,Is the national day offer still valid?,pricing_offers,question,neutral,
+2025-03-14,Instagram,Comment,en,Can I pay in instalments with Tabby?,pricing_offers,question,neutral,
+2025-03-14,Facebook,Comment,en,What time do you open on Fridays?,opening_hours,question,neutral,
+2025-03-14,Facebook,Direct Message,en,Can I transfer the rest of my membership to my brother?,membership,request,neutral,
+2025-03-14,Instagram,Direct Message,ar,اللهم صل على سيدنا محمد,other,other,neutral,May Allah bless our Prophet Muhammad
+2025-03-14,Instagram,Direct Message,ar,نتمنى فرع نسائي في الأحساء,branches,request,neutral,I wish there was a women's branch in Al-Ahsa.
+2025-03-14,Twitter,Comment,en,Half of the treadmills have been out of order since last week,equipment,complaint,negative,
+2025-03-14,Twitter,Comment,en,"Your page says 24 hours, but the doors were locked at midnight",opening_hours,complaint,negative,
+2025-03-14,Twitter,Comment,en,The new version of the app is so much faster. Nice work,other,praise,positive,
+2025-03-14,Instagram,Comment,ar,جيت الساعة ست الصباح ولقيته مقفل مع إن الموقع يقول مفتوح,facility,complaint,negative,"I arrived at 6 AM and found it closed, even though the website says it's open."
+2025-03-13,Instagram,Direct Message,en,Can I pay in instalments with Tabby?,pricing_offers,question,neutral,
+2025-03-13,Twitter,Comment,ar,المسبح مقفل من أسبوعين ومحد يعرف متى يفتح,pool_spa,complaint,negative,The pool has been closed for two weeks and no one knows when it will open.
+2025-03-13,Facebook,Comment,ar,السلام عليكم,other,other,neutral,Peace be upon you
+2025-03-13,Twitter,Comment,ar,نتمنى فرع نسائي في الأحساء,branches,request,neutral,I wish there was a women's branch in Al-Ahsa.
+2025-03-13,Twitter,Direct Message,ar,هل الاشتراك يشمل جميع الفروع؟ [number],membership,question,neutral,Does the membership include all branches?
+2025-03-12,Twitter,Direct Message,ar,الساونا الجديدة روعة,pool_spa,praise,positive,The new sauna is wonderful.
+2025-03-12,Instagram,Comment,ar,هل الاشتراك يشمل جميع الفروع؟,membership,question,neutral,Does the membership include all branches?
+2025-03-12,Twitter,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-03-12,Facebook,Comment,ar,الباركود ما يشتغل عند البوابة,app_account,complaint,negative,The barcode isn't working at the gate.
+2025-03-12,Facebook,Direct Message,ar,ياليت تمددون الدوام يوم الجمعة,opening_hours,question,neutral,Could you extend the opening hours on Friday?
+2025-03-12,Twitter,Direct Message,ar,كم مرة أقدر أجمد الاشتراك في السنة؟,freeze_cancel,question,neutral,How many times can I freeze my membership per year?
+2025-03-12,Facebook,Direct Message,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-03-12,Instagram,Direct Message,ar,ممكن توفرون أوزان أثقل؟,equipment,question,neutral,Could you provide heavier weights?
+2025-03-12,Instagram,Direct Message,ar,كم مرة أقدر أجمد الاشتراك في السنة؟,freeze_cancel,question,neutral,How many times can I freeze my membership per year?
+2025-03-12,Instagram,Comment,ar,هل الاشتراك يشمل جميع الفروع؟,membership,question,neutral,Does the membership include all branches?
+2025-03-12,Instagram,Comment,ar,ممكن توفرون أوزان أثقل؟,equipment,question,neutral,Could you provide heavier weights?
+2025-03-12,Instagram,Comment,en,The man at reception was rude to me in front of everyone,staff_service,complaint,negative,
+2025-03-12,Facebook,Direct Message,ar,جهاز الصدر خربان من شهر ولا أحد صلحه,equipment,complaint,negative,The chest press machine is broken for a month and no one has fixed it.
+2025-03-11,Instagram,Comment,ar,كم مرة أقدر أجمد الاشتراك في السنة؟,freeze_cancel,question,neutral,How many times can I freeze my membership per year?
+2025-03-11,Instagram,Direct Message,en,Where is your nearest branch to the airport?,branches,question,neutral,
+2025-03-11,Instagram,Comment,en,Can I pay in instalments with Tabby?,pricing_offers,question,neutral,
+2025-03-11,Instagram,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-03-11,Twitter,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-03-10,Twitter,Comment,en,I would like to apply for the receptionist position,jobs,request,neutral,
+2025-03-10,Instagram,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-03-10,Twitter,Direct Message,ar,النادي صار مزدحم بعد العروض,crowding,complaint,negative,The gym has become crowded after the promotions.
+2025-03-10,Twitter,Direct Message,ar,عرض اليوم الوطني ممتاز شكرا لكم,pricing_offers,praise,positive,"Today's National Day offer is excellent, thank you."
+2025-03-10,Facebook,Comment,en,The app crashes every time I try to book [user],app_account,complaint,negative,
+2025-03-10,Facebook,Direct Message,ar,ارجو إرسال الفاتورة على الإيميل,billing,question,neutral,Please send the invoice via email.
+2025-03-10,Instagram,Comment,en,Loved the new sauna. So relaxing after training,pool_spa,praise,positive,
+2025-03-10,Instagram,Direct Message,ar,وين أرسل السيرة الذاتية؟,jobs,question,neutral,Where do I send my resume?
+2025-03-10,Instagram,Direct Message,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-03-10,Instagram,Direct Message,en,Please open earlier on weekends,opening_hours,question,neutral,
+2025-03-09,Instagram,Direct Message,ar,جهاز الصدر خربان من شهر ولا أحد صلحه,equipment,complaint,negative,The chest press machine is broken for a month and no one has fixed it.
+2025-03-09,Instagram,Comment,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-03-09,Instagram,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-03-09,Instagram,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-03-09,Instagram,Comment,en,Far too many people for such a small gym,crowding,complaint,negative,
+2025-03-09,Instagram,Direct Message,en,The new version of the app is so much faster. Nice work,other,praise,positive,
+2025-03-09,Facebook,Comment,en,Are you hiring trainers at the moment?,jobs,question,neutral,
+2025-03-08,Instagram,Direct Message,ar,هل يوجد تقسيط عن طريق تمارا؟ [user],billing,question,neutral,Is there installment payment available through Tamara?
+2025-03-08,Instagram,Direct Message,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-03-08,Twitter,Direct Message,en,I would like to apply for the receptionist position,jobs,request,neutral,
+2025-03-08,Twitter,Comment,en,I would like to apply for the receptionist position,jobs,request,neutral,
+2025-03-08,Twitter,Comment,ar,وين أرسل السيرة الذاتية؟,jobs,question,neutral,Where do I send my resume?
+2025-03-08,Instagram,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-03-07,Instagram,Direct Message,en,The new prices are ridiculous. I used to pay half of that [link],pricing_offers,complaint,negative,
+2025-03-07,Facebook,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-03-07,Instagram,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-03-07,Instagram,Comment,en,Is the national day offer still valid?,pricing_offers,question,neutral,
+2025-03-07,Facebook,Comment,ar,موظف الاستقبال تعامله راقي جدا شكرا له,staff_service,praise,positive,"The receptionist was very kind to me, thank you."
+2025-03-07,Instagram,Comment,ar,شكرا لكم على كل شي,other,praise,positive,Thank you for everything.
+2025-03-07,Twitter,Comment,en,What time do you open on Fridays?,opening_hours,question,neutral,
+2025-03-06,Twitter,Comment,en,You closed the only women's branch in our area,branches,complaint,negative,
+2025-03-06,Instagram,Direct Message,ar,ممكن توفرون أوزان أثقل؟,equipment,question,neutral,Could you provide heavier weights?
+2025-03-06,Facebook,Comment,ar,بكم الاشتراك السنوي؟,pricing_offers,question,neutral,What is the annual membership fee?
+2025-03-05,Facebook,Comment,ar,متى يكون النادي فاضي؟,opening_hours,question,neutral,When is the gym empty?
+2025-03-05,Instagram,Comment,en,Far too many people for such a small gym,crowding,complaint,negative,
+2025-03-05,Twitter,Direct Message,ar,متى يكون النادي فاضي؟,opening_hours,question,neutral,When is the gym empty?
+2025-03-05,Facebook,Direct Message,en,The man at reception was rude to me in front of everyone,staff_service,complaint,negative,
+2025-03-05,Instagram,Comment,ar,كم ساعات الدوام في رمضان؟,opening_hours,question,neutral,What are the opening hours during Ramadan?
+2025-03-05,Instagram,Comment,en,You are simply the best! Thank you,other,praise,positive,
+2025-03-05,Twitter,Comment,en,The pool water was freezing and full of chlorine today,pool_spa,complaint,negative,
+2025-03-05,Twitter,Comment,en,Please open a branch in the north of the city [number],branches,request,neutral,
+2025-03-05,Instagram,Direct Message,en,I cancelled three weeks ago and still have no refund. This is unacceptable,freeze_cancel,complaint,negative,
+2025-03-05,Instagram,Comment,en,What time do you open on Fridays?,opening_hours,question,neutral,
+2025-03-05,Twitter,Direct Message,ar,اللهم صل على سيدنا محمد,other,other,neutral,May Allah bless our Prophet Muhammad
+2025-03-05,Facebook,Comment,en,Can I pay in instalments with Tabby?,pricing_offers,question,neutral,
+2025-03-05,Instagram,Comment,ar,جيت الساعة ست الصباح ولقيته مقفل مع إن الموقع يقول مفتوح [user],branches,complaint,negative,"I arrived at 6 AM and found it closed, even though the website says it's open."
+2025-03-05,Instagram,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-03-04,Instagram,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-03-04,Instagram,Comment,ar,الساونا الجديدة روعة [number],pool_spa,other,positive,The new sauna is wonderful [number]
+2025-03-04,Twitter,Direct Message,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-03-04,Twitter,Comment,en,What is the quietest time to come?,opening_hours,question,neutral,
+2025-03-04,Instagram,Comment,en,Are you hiring trainers at the moment?,jobs,question,neutral,
+2025-03-03,Instagram,Comment,en,Please open earlier on weekends,opening_hours,question,neutral,
+2025-03-03,Instagram,Comment,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-03-03,Twitter,Comment,en,Where is your nearest branch to the airport?,branches,question,neutral,
+2025-03-03,Instagram,Direct Message,en,Does the basic membership include all branches?,membership,question,neutral,
+2025-03-03,Instagram,Comment,en,Please add heavier dumbbells to the free weights area,equipment,request,neutral,
+2025-03-03,Facebook,Direct Message,en,I cancelled three weeks ago and still have no refund. This is unacceptable,freeze_cancel,complaint,negative,
+2025-03-03,Instagram,Comment,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-03-03,Instagram,Comment,en,What time do you open on Fridays?,opening_hours,question,neutral,
+2025-05-24,Instagram,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-05-23,Instagram,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-05-22,Instagram,Comment,ar,بكم الاشتراك السنوي؟ [number],pricing_offers,question,neutral,What is the annual membership fee?
+2025-05-20,Instagram,Direct Message,en,The air conditioning has not worked for days,facility,complaint,negative,
+2025-05-10,Instagram,Comment,ar,دورات المياه وسخة والريحة لا تطاق,facility,complaint,negative,The showers are dirty and the smell is unbearable.
+2025-05-04,Facebook,Comment,ar,النادي نظيف ومرتب ما شاء الله,facility,praise,positive,"The gym is clean and well-maintained, may God bless."
+2025-04-29,Instagram,Direct Message,en,The Tuesday boxing class is the best part of my week,classes_training,praise,positive,
+2025-04-25,Instagram,Direct Message,en,After 6 pm it is so packed that I wait 20 minutes for every machine,crowding,complaint,negative,
+2025-04-23,Twitter,Comment,en,Loved the new sauna. So relaxing after training,pool_spa,praise,positive,
+2025-04-20,Twitter,Direct Message,ar,جيت الساعة ست الصباح ولقيته مقفل مع إن الموقع يقول مفتوح,facility,complaint,negative,"I arrived at 6 AM and found it closed, even though the website says it's open."
+2025-04-14,Twitter,Comment,en,Captain Omar is brilliant. He really cares about his members [link],staff_service,praise,positive,
+2025-04-13,Twitter,Direct Message,en,Please open earlier on weekends,opening_hours,question,neutral,
+2025-04-10,Twitter,Direct Message,en,Can I bring a guest with me?,classes_training,question,neutral,
+2025-03-31,Instagram,Comment,en,I cancelled three weeks ago and still have no refund. This is unacceptable,freeze_cancel,complaint,negative,
+2025-03-31,Twitter,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
+2025-03-15,Instagram,Direct Message,ar,ابغى أجمد اشتراكي لمدة شهر بسبب السفر,freeze_cancel,request,neutral,I want to freeze my membership for a month due to travel.
+2025-03-11,Facebook,Comment,ar,ابغى أقدم على وظيفة مدرب,jobs,request,neutral,I want to apply for a trainer position
+2025-03-10,Facebook,Direct Message,ar,كيف أغير كلمة المرور؟,app_account,question,neutral,How do I change my password?
+2025-03-08,Instagram,Comment,en,Good morning everyone,other,other,positive,

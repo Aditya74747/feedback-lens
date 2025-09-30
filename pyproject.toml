@@ -1,0 +1,38 @@
+[project]
+name = "feedback-lens"
+version = "0.1.0"
+description = "Turn a social-inbox export of Arabic and English customer messages into topics, sentiment and a dashboard, running entirely on your own machine."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Aditya Ghatage" }]
+dependencies = [
+    "httpx>=0.27",
+    "ollama>=0.6.1",
+    "pandas>=2.3.3",
+    "pydantic>=2.10",
+    "pyyaml>=6.0",
+    "scikit-learn>=1.8.0",
+    "streamlit>=1.69",
+]
+
+[project.scripts]
+feedback-lens = "feedback_lens.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8.3", "ruff>=0.9"]
+
+[build-system]
+requires = ["uv_build>=0.9,<0.13"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+extend-exclude = ["legacy", "*.ipynb"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

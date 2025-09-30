@@ -1,0 +1,104 @@
+# Topics the analyser can assign. Edit this file to adapt the project to another business.
+#
+# keywords are used by the "rules" backend, descriptions by the "ollama" backend.
+# A trailing * matches any ending (cancel* finds "cancelled"). Arabic keywords also match
+# with the usual attached prefixes, such as ال and و. The topic with the most matching
+# keywords wins; on a tie, the topic listed first wins.
+
+topics:
+  - id: freeze_cancel
+    label: Freeze, cancel, refund
+    description: Pausing, cancelling or transferring a membership, or getting money back
+    keywords: [freez*, frozen, pause, suspend*, cancel*, refund*, money back, transfer*,
+               تجميد*, اجمد, الغاء*, الغي, استرداد, استرجاع, تنازل, نقل اشتراك*]
+
+  - id: billing
+    label: Payment and billing
+    description: Failed payments, wrong or double charges, invoices, instalments
+    keywords: [payment*, paid, charged, charge, invoice*, instalment*, installment*, card,
+               billing, tabby, tamara, دفع, الدفع, خصم مبلغ, سحب*, فاتوره, تقسيط, اقساط,
+               تابي, تمارا, بطاقه]
+
+  - id: pricing_offers
+    label: Prices and offers
+    description: How much something costs, discounts and promotions
+    keywords: [price*, pricing, cost*, how much, offer*, discount*, promo*, expensive, deal*,
+               سعر*, اسعار*, بكم, كم الاشتراك, عرض, عروض*, خصم, خصومات, غالي*, تخفيض*]
+
+  - id: opening_hours
+    label: Opening hours
+    description: When a branch or facility is open, including holidays and Ramadan
+    keywords: [open, opening hours, opening times, hours, close, closes, closing, timing*,
+               ramadan, eid, 24/7, دوام*, ساعات, مواعيد, تفتح*, تفتحون, يفتح, تقفل*, يقفل,
+               رمضان, العيد]
+
+  - id: pool_spa
+    label: Pool and spa
+    description: Swimming pool, sauna, steam room and jacuzzi
+    keywords: [pool*, swim*, sauna*, steam, jacuzzi*, chlorine, مسبح*, سباحه, ساونا, بخار,
+               جاكوزي, كلور]
+
+  - id: classes_training
+    label: Classes and training
+    description: Group classes, personal training, coaches' sessions and class booking
+    keywords: [class, classes, personal training, training, yoga, pilates, zumba, boxing,
+               spinning, workout plan, كلاس*, حصه, حصص, تدريب*, يوغا, بيلاتس, زومبا,
+               ملاكمه, برنامج تدريبي]
+
+  - id: equipment
+    label: Equipment
+    description: Machines and weights that are broken, missing or insufficient
+    keywords: [equipment, machine*, treadmill*, dumbbell*, weights, barbell*, bench*, broken,
+               out of order, جهاز, اجهزه*, سير, دمبل*, اوزان, معدات, خربان*, عطلان*, صيانه]
+
+  - id: crowding
+    label: Crowding
+    description: The gym is too full or there are queues
+    keywords: [crowd*, overcrowd*, packed, busy, queue*, full, no space, زحمه, زحام, مزدحم*,
+               ازدحام, طابور]
+
+  - id: facility
+    label: Cleanliness and facility
+    description: Cleaning, air conditioning, showers, lockers, smell, noise, parking
+    keywords: [clean*, dirty, smell*, shower*, toilet*, locker*, towel*, air conditioning, ac,
+               hot, noise, loud, music, parking, نظافه, وسخ*, ريحه, رائحه, حمامات, دش,
+               خزائن, خزانه, مناشف, مكيف*, تكييف, حر, موسيقي, مواقف]
+
+  - id: app_account
+    label: App and account
+    description: Mobile app, website, login, passwords, entry codes
+    keywords: [app, website, login, log in, password*, account, barcode, qr, crash*, code,
+               update, تطبيق*, موقعكم الالكتروني, تسجيل الدخول, كلمه المرور, حسابي, باركود,
+               يعلق, الكود, رمز]
+
+  - id: jobs
+    label: Jobs
+    description: Vacancies and job applications
+    keywords: [job*, vacanc*, hiring, cv, resume, career*, apply, recruit*, وظيفه, وظائف,
+               توظيف, شاغر*, سيره ذاتيه, سيرتي]
+
+  - id: staff_service
+    label: Staff and customer service
+    description: How staff, coaches or customer service behave or respond
+    keywords: [staff, reception*, employee*, customer service, rude, helpful, coach*, trainer*,
+               reply, replies, answer*, no response, موظف*, استقبال, خدمه العملاء, مدرب*,
+               كابتن, تعامل*, ترد*, احد يرد, رد]
+
+  - id: branches
+    label: Branches and locations
+    description: Where branches are and requests for new ones
+    keywords: [branch*, location*, near, nearest, city, address, where, فرع*, فروع*, موقع*,
+               وين, اقرب, مدينه, حي]
+
+  - id: membership
+    label: Membership
+    description: Joining, renewing, membership types and what they include
+    keywords: [member*, subscri*, renew*, join, sign up, register*, plan, package*, guest*,
+               اشتراك*, اشترك, تجديد, اجدد, عضويه*, تسجيل, باقه, باقات]
+
+intents:
+  complaint: The customer reports a problem or is unhappy
+  question: The customer asks for information
+  request: The customer asks the company to do something
+  praise: The customer is happy or says thank you
+  other: None of these, such as a greeting or tagging a friend
