@@ -7,15 +7,16 @@ machine.
 
 ![Dashboard with topic and weekly charts for the sample data](docs/dashboard.png)
 
-It started as a set of notebooks for a gym chain's social-media inbox, so the topics are about
-gyms. You can change them in one file.
+Originally built as a set of notebooks in September 2025; rebuilt as a full application in December
+2026. The notebooks were for a gym chain's social-media inbox, so the topics are about gyms. You can
+change them in one file.
 
 ## Try it
 
 You need [uv](https://docs.astral.sh/uv/getting-started/installation/).
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/feedback-lens.git
+git clone https://github.com/Aditya74747/feedback-lens.git
 cd feedback-lens
 uv sync
 uv run feedback-lens dashboard data/sample/results.csv
