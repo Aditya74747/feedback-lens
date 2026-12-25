@@ -28,7 +28,7 @@
 2025-05-22,Instagram,Direct Message,ar,شكرا لكم على كل شي,other,praise,positive,Thank you for everything.
 2025-05-22,Facebook,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
 2025-05-21,Twitter,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
-2025-05-21,Instagram,Comment,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-05-21,Instagram,Comment,en,Captain [name] is brilliant. He really cares about his members,staff_service,praise,positive,
 2025-05-21,Twitter,Comment,ar,وين أقرب فرع لحي النرجس؟,branches,question,neutral,What is the nearest branch in Al Najis?
 2025-05-21,Facebook,Direct Message,ar,عرض اليوم الوطني ممتاز شكرا لكم [link],pricing_offers,praise,positive,"Today's National Day offer is excellent, thank you [link]"
 2025-05-21,Instagram,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
@@ -108,7 +108,7 @@
 2025-05-08,Twitter,Comment,en,Please open earlier on weekends,opening_hours,question,neutral,
 2025-05-08,Twitter,Comment,ar,متى يكون النادي فاضي؟,opening_hours,question,neutral,When is the gym empty?
 2025-05-08,Facebook,Comment,en,The man at reception was rude to me in front of everyone,staff_service,complaint,negative,
-2025-05-08,Twitter,Comment,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-05-08,Twitter,Comment,en,Captain [name] is brilliant. He really cares about his members,staff_service,praise,positive,
 2025-05-07,Instagram,Comment,en,Loved the new sauna. So relaxing after training,pool_spa,praise,positive,
 2025-05-06,Twitter,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
 2025-05-06,Instagram,Comment,ar,كيف أغير كلمة المرور؟ [user],app_account,question,neutral,How do I change my password?
@@ -137,7 +137,7 @@
 2025-05-04,Twitter,Comment,en,The Tuesday boxing class is the best part of my week [link],classes_training,praise,positive,
 2025-05-03,Instagram,Comment,en,Please open earlier on weekends [number],opening_hours,question,neutral,
 2025-05-03,Twitter,Comment,en,The air conditioning has not worked for days,facility,complaint,negative,
-2025-05-03,Facebook,Comment,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-05-03,Facebook,Comment,en,Captain [name] is brilliant. He really cares about his members,staff_service,praise,positive,
 2025-05-03,Instagram,Direct Message,en,How much is a yearly membership for students?,pricing_offers,question,neutral,
 2025-05-03,Facebook,Comment,ar,موظف الاستقبال تعامله راقي جدا شكرا له,staff_service,praise,positive,"The receptionist was very kind to me, thank you."
 2025-05-03,Instagram,Direct Message,en,Half of the treadmills have been out of order since last week,equipment,complaint,negative,
@@ -147,13 +147,13 @@
 2025-05-02,Instagram,Comment,ar,وين أقرب فرع لحي النرجس؟,branches,question,neutral,What is the nearest branch in Al Najis?
 2025-05-02,Instagram,Comment,ar,الباركود ما يشتغل عند البوابة,app_account,complaint,negative,The barcode isn't working at the gate.
 2025-05-02,Twitter,Comment,en,It is always so clean here. Respect to the cleaning team,facility,praise,positive,
-2025-05-02,Facebook,Direct Message,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-05-02,Facebook,Direct Message,en,Captain [name] is brilliant. He really cares about his members,staff_service,praise,positive,
 2025-05-02,Twitter,Direct Message,ar,النادي صار مزدحم بعد العروض,crowding,complaint,negative,The gym has become crowded after the promotions.
 2025-05-02,Instagram,Direct Message,ar,متى تفتحون فرع في تبوك؟,branches,question,neutral,When do you open a branch in Tabuk?
 2025-05-01,Twitter,Direct Message,en,The air conditioning has not worked for days,facility,complaint,negative,
 2025-05-01,Twitter,Comment,en,Loved the new sauna. So relaxing after training,pool_spa,praise,positive,
 2025-05-01,Facebook,Comment,ar,نتمنى فرع نسائي في الأحساء,branches,request,neutral,I wish there was a women's branch in Al-Ahsa.
-2025-05-01,Twitter,Direct Message,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-05-01,Twitter,Direct Message,en,Captain [name] is brilliant. He really cares about his members,staff_service,praise,positive,
 2025-05-01,Twitter,Comment,en,Can I transfer the rest of my membership to my brother?,membership,request,neutral,
 2025-05-01,Instagram,Comment,en,The new prices are ridiculous. I used to pay half of that,pricing_offers,complaint,negative,
 2025-05-01,Facebook,Comment,ar,عرض اليوم الوطني ممتاز شكرا لكم,pricing_offers,praise,positive,"Today's National Day offer is excellent, thank you."
@@ -174,7 +174,7 @@
 2025-04-26,Instagram,Direct Message,en,What is the quietest time to come? [user],opening_hours,question,neutral,
 2025-04-26,Instagram,Direct Message,en,Does the basic membership include all branches?,membership,question,neutral,
 2025-04-25,Facebook,Comment,ar,متى جدول كلاسات الزومبا؟,classes_training,question,neutral,When is the Zumba class schedule?
-2025-04-25,Twitter,Comment,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-04-25,Twitter,Comment,en,Captain [name] is brilliant. He really cares about his members,staff_service,praise,positive,
 2025-04-25,Instagram,Comment,ar,عرض اليوم الوطني ممتاز شكرا لكم,pricing_offers,praise,positive,"Today's National Day offer is excellent, thank you."
 2025-04-25,Twitter,Direct Message,en,"Your page says 24 hours, but the doors were locked at midnight",opening_hours,complaint,negative,
 2025-04-25,Instagram,Direct Message,en,Please open a branch in the north of the city [user],branches,request,neutral,
@@ -212,7 +212,7 @@
 2025-04-20,Twitter,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
 2025-04-19,Instagram,Direct Message,ar,السلام عليكم,other,other,neutral,Peace be upon you
 2025-04-19,Instagram,Direct Message,ar,الساونا الجديدة روعة,pool_spa,praise,positive,The new sauna is wonderful.
-2025-04-19,Twitter,Direct Message,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-04-19,Twitter,Direct Message,en,Captain [name] is brilliant. He really cares about his members,staff_service,praise,positive,
 2025-04-18,Instagram,Comment,en,Is the national day offer still valid? [user],pricing_offers,question,neutral,
 2025-04-18,Instagram,Direct Message,ar,متى تفتحون فرع في تبوك؟ [number],branches,question,neutral,When do you open a branch in Tabuk?
 2025-04-18,Instagram,Direct Message,en,You are simply the best! Thank you,other,praise,positive,
@@ -258,7 +258,7 @@
 2025-04-11,Twitter,Direct Message,ar,الساونا الجديدة روعة,pool_spa,praise,positive,The new sauna is wonderful.
 2025-04-11,Twitter,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
 2025-04-11,Instagram,Direct Message,en,Please open earlier on weekends,opening_hours,question,neutral,
-2025-04-11,Twitter,Direct Message,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-04-11,Twitter,Direct Message,en,Captain [name] is brilliant. He really cares about his members,staff_service,praise,positive,
 2025-04-11,Instagram,Direct Message,ar,كم مرة أقدر أجمد الاشتراك في السنة؟,freeze_cancel,question,neutral,How many times can I freeze my membership per year?
 2025-04-11,Instagram,Comment,en,The man at reception was rude to me in front of everyone,staff_service,complaint,negative,
 2025-04-11,Twitter,Direct Message,ar,جيت الساعة ست الصباح ولقيته مقفل مع إن الموقع يقول مفتوح [user],branches,complaint,negative,"I arrived at 6 AM and found it closed, even though the website says it's open."
@@ -326,7 +326,7 @@
 2025-04-01,Facebook,Comment,en,Are you hiring trainers at the moment?,jobs,question,neutral,
 2025-04-01,Facebook,Comment,ar,جيت الساعة ست الصباح ولقيته مقفل مع إن الموقع يقول مفتوح,facility,complaint,negative,"I arrived at 6 AM and found it closed, even though the website says it's open."
 2025-04-01,Twitter,Comment,en,Please open a branch in the north of the city [link],branches,request,neutral,
-2025-04-01,Twitter,Direct Message,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-04-01,Twitter,Direct Message,en,Captain [name] is brilliant. He really cares about his members,staff_service,praise,positive,
 2025-04-01,Instagram,Direct Message,en,The air conditioning has not worked for days,facility,complaint,negative,
 2025-04-01,Facebook,Direct Message,en,After 6 pm it is so packed that I wait 20 minutes for every machine,crowding,complaint,negative,
 2025-04-01,Twitter,Comment,en,The air conditioning has not worked for days,facility,complaint,negative,
@@ -369,7 +369,7 @@
 2025-03-26,Twitter,Direct Message,ar,جيت الساعة ست الصباح ولقيته مقفل مع إن الموقع يقول مفتوح,facility,complaint,negative,"I arrived at 6 AM and found it closed, even though the website says it's open."
 2025-03-26,Facebook,Comment,ar,متى يكون النادي فاضي؟ [number],opening_hours,question,neutral,When is the gym empty? [number]
 2025-03-26,Facebook,Comment,ar,كم مرة أقدر أجمد الاشتراك في السنة؟,freeze_cancel,question,neutral,How many times can I freeze my membership per year?
-2025-03-26,Facebook,Direct Message,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-03-26,Facebook,Direct Message,en,Captain [name] is brilliant. He really cares about his members,staff_service,praise,positive,
 2025-03-26,Instagram,Direct Message,en,Can I transfer the rest of my membership to my brother?,membership,request,neutral,
 2025-03-25,Twitter,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
 2025-03-25,Instagram,Comment,ar,كم مرة أقدر أجمد الاشتراك في السنة؟ [number],freeze_cancel,question,neutral,How many times can I freeze my membership per year?
@@ -399,12 +399,12 @@
 2025-03-22,Facebook,Direct Message,en,The new prices are ridiculous. I used to pay half of that,pricing_offers,complaint,negative,
 2025-03-22,Instagram,Direct Message,ar,المسبح مقفل من أسبوعين ومحد يعرف متى يفتح,pool_spa,complaint,negative,The pool has been closed for two weeks and no one knows when it will open.
 2025-03-22,Twitter,Comment,en,Is the national day offer still valid?,pricing_offers,question,neutral,
-2025-03-22,Instagram,Comment,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-03-22,Instagram,Comment,en,Captain [name] is brilliant. He really cares about his members,staff_service,praise,positive,
 2025-03-22,Facebook,Direct Message,en,How much is a yearly membership for students? [number],pricing_offers,question,neutral,
 2025-03-22,Twitter,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
 2025-03-22,Instagram,Comment,en,Do you have a leg press at the new place?,equipment,question,neutral,
 2025-03-21,Twitter,Direct Message,en,Please open earlier on weekends,opening_hours,question,neutral,
-2025-03-21,Instagram,Comment,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-03-21,Instagram,Comment,en,Captain [name] is brilliant. He really cares about his members,staff_service,praise,positive,
 2025-03-21,Twitter,Direct Message,ar,هل الاشتراك يشمل جميع الفروع؟,membership,question,neutral,Does the membership include all branches?
 2025-03-21,Instagram,Direct Message,en,How do I change the phone number on my account?,app_account,question,neutral,
 2025-03-21,Instagram,Direct Message,en,You closed the only women's branch in our area [link],branches,complaint,negative,
@@ -414,7 +414,7 @@
 2025-03-21,Twitter,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
 2025-03-21,Instagram,Comment,en,The app crashes every time I try to book,app_account,complaint,negative,
 2025-03-21,Twitter,Direct Message,en,It is always so clean here. Respect to the cleaning team,facility,praise,positive,
-2025-03-21,Twitter,Direct Message,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-03-21,Twitter,Direct Message,en,Captain [name] is brilliant. He really cares about his members,staff_service,praise,positive,
 2025-03-21,Instagram,Comment,ar,عرض اليوم الوطني ممتاز شكرا لكم,pricing_offers,praise,positive,"Today's National Day offer is excellent, thank you."
 2025-03-20,Twitter,Comment,en,I would like to apply for the receptionist position,jobs,request,neutral,
 2025-03-20,Instagram,Direct Message,en,The air conditioning has not worked for days,facility,complaint,negative,
@@ -439,7 +439,7 @@
 2025-03-18,Twitter,Direct Message,ar,الأسعار صارت غالية جدا مقارنة بالأندية الثانية,pricing_offers,complaint,negative,The prices have become very expensive compared to other gyms.
 2025-03-18,Instagram,Comment,en,Are you hiring trainers at the moment?,jobs,question,neutral,
 2025-03-18,Instagram,Direct Message,ar,بكم الاشتراك السنوي؟,pricing_offers,question,neutral,What is the annual membership fee?
-2025-03-18,Facebook,Comment,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-03-18,Facebook,Comment,en,Captain [name] is brilliant. He really cares about his members,staff_service,praise,positive,
 2025-03-17,Twitter,Comment,en,Please open a branch in the north of the city,branches,request,neutral,
 2025-03-17,Facebook,Direct Message,ar,التطبيق يعلق وما أقدر أسجل دخول,app_account,question,negative,The app is crashing and I can't log in.
 2025-03-17,Facebook,Direct Message,en,Can I bring a guest with me?,classes_training,question,neutral,
@@ -543,7 +543,7 @@
 2025-03-05,Instagram,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
 2025-03-04,Instagram,Direct Message,en,Please open a branch in the north of the city,branches,request,neutral,
 2025-03-04,Instagram,Comment,ar,الساونا الجديدة روعة [number],pool_spa,other,positive,The new sauna is wonderful [number]
-2025-03-04,Twitter,Direct Message,en,Captain Omar is brilliant. He really cares about his members,staff_service,praise,positive,
+2025-03-04,Twitter,Direct Message,en,Captain [name] is brilliant. He really cares about his members,staff_service,praise,positive,
 2025-03-04,Twitter,Comment,en,What is the quietest time to come?,opening_hours,question,neutral,
 2025-03-04,Instagram,Comment,en,Are you hiring trainers at the moment?,jobs,question,neutral,
 2025-03-03,Instagram,Comment,en,Please open earlier on weekends,opening_hours,question,neutral,
@@ -564,7 +564,7 @@
 2025-04-25,Instagram,Direct Message,en,After 6 pm it is so packed that I wait 20 minutes for every machine,crowding,complaint,negative,
 2025-04-23,Twitter,Comment,en,Loved the new sauna. So relaxing after training,pool_spa,praise,positive,
 2025-04-20,Twitter,Direct Message,ar,جيت الساعة ست الصباح ولقيته مقفل مع إن الموقع يقول مفتوح,facility,complaint,negative,"I arrived at 6 AM and found it closed, even though the website says it's open."
-2025-04-14,Twitter,Comment,en,Captain Omar is brilliant. He really cares about his members [link],staff_service,praise,positive,
+2025-04-14,Twitter,Comment,en,Captain [name] is brilliant. He really cares about his members [link],staff_service,praise,positive,
 2025-04-13,Twitter,Direct Message,en,Please open earlier on weekends,opening_hours,question,neutral,
 2025-04-10,Twitter,Direct Message,en,Can I bring a guest with me?,classes_training,question,neutral,
 2025-03-31,Instagram,Comment,en,I cancelled three weeks ago and still have no refund. This is unacceptable,freeze_cancel,complaint,negative,

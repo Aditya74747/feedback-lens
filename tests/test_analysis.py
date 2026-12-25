@@ -11,6 +11,7 @@ from feedback_lens import llm, rules
 from feedback_lens.evaluate import FIELDS, evaluate
 from feedback_lens.pipeline import analyse, complaint_changes
 from feedback_lens.taxonomy import SENTIMENTS, load_taxonomy
+from feedback_lens.text import redact
 from feedback_lens.themes import find_themes
 
 SAMPLE = Path(__file__).parents[1] / "data" / "sample"
@@ -62,7 +63,7 @@ def test_each_text_is_classified_once_and_failures_stay_empty():
 
 def test_evaluate_counts_failures_as_wrong():
     gold = pd.read_csv(SAMPLE / "labelled.csv", encoding="utf-8-sig")
-    answers = gold.set_index("text")[FIELDS].to_dict("index")
+    answers = gold.set_index(gold["text"].map(redact))[FIELDS].to_dict("index")
     scores, mistakes = evaluate(gold, lambda text, _: answers[text])
     assert (scores["accuracy"] == 1).all() and mistakes.empty
     scores, mistakes = evaluate(gold, lambda *_: None)

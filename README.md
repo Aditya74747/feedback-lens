@@ -8,8 +8,7 @@ machine.
 ![Dashboard with topic and weekly charts for the sample data](docs/dashboard.png)
 
 Originally built as a set of notebooks in September 2025; rebuilt as a full application in December
-2026. The notebooks were for a gym chain's social-media inbox, so the topics are about gyms. You can
-change them in one file.
+2026. The example topics are about gyms. You can change them in one file.
 
 ## Try it
 
@@ -60,7 +59,7 @@ This groups messages with similar wording, to show what your topic list is missi
 ```mermaid
 flowchart LR
     A[CSV] --> B[Keep customer messages<br>and drop repeats]
-    B --> C[Remove links, emails,<br>handles and long numbers]
+    B --> C[Mask links, emails, handles,<br>numbers and some names]
     C --> D[Detect language]
     D --> E{Backend}
     E -->|rules| F[Keyword lists]
@@ -102,10 +101,17 @@ update those too.
 
 ## Privacy
 
-Links, email addresses, handles and numbers of nine or more digits are removed before analysis, and
-the customer-name column is ignored. Names written inside a message are **not** removed, so treat
-`output/` and `.cache/` as confidential. Git ignores both, along with every CSV outside
-`data/sample/`.
+All data in this repository is made up. No real customer messages are included.
+
+When you analyse your own file:
+
+- Links, email addresses, handles and numbers of five or more digits are masked before analysis.
+  The customer-name column is ignored.
+- Names are masked after phrases like "my name is", "اسمي" or "Coach". **Other names can be
+  missed**, so treat `output/` and `.cache/` as confidential. Git ignores both, along with every
+  CSV outside `data/sample/`.
+- The dashboard hides message text until you turn it on, and leaves it out of the download too.
+- `analyze --hide-text` saves only dates, networks and labels, which is safer to share.
 
 ## Known limits
 

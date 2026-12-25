@@ -1,6 +1,7 @@
 import sys
 from pathlib import Path
 
+import pandas as pd
 import pytest
 from streamlit.testing.v1 import AppTest
 
@@ -58,3 +59,23 @@ def test_uploading_any_csv(monkeypatch):
     app.sidebar.button[0].click().run()
     assert not app.exception
     assert app.metric[0].value == "2"
+    # What customers wrote stays hidden until it is asked for.
+    assert "text" not in app.dataframe[-1].value
+    app.toggle[0].set_value(True).run()
+    assert "The pool is dirty" in app.dataframe[-1].value["text"].tolist()
+
+
+def test_hide_text_saves_only_labels(tmp_path, monkeypatch, capsys):
+    path = tmp_path / "labels.csv"
+    export = ROOT / "data/sample/export.csv"
+    assert run_cli(monkeypatch, "analyze", export, "-o", path, "--hide-text") == 0
+    saved = pd.read_csv(path, encoding="utf-8-sig")
+    assert "topic" in saved and not {"text", "english"} & set(saved)
+
+    monkeypatch.setattr(sys, "argv", ["dashboard.py", str(path)])
+    app = AppTest.from_file(str(APP), default_timeout=30).run()
+    assert not app.exception
+    assert not app.toggle
+
+    assert run_cli(monkeypatch, "themes", path) == 1
+    assert "--hide-text" in capsys.readouterr().err

@@ -10,7 +10,7 @@ _ARABIC_STOP_WORDS = """
 في من على عن الى مع هذا هذه هل ما لا يا او ان انا انتم كل بعد قبل لو كم وين متى كيف السلام
 عليكم ورحمة الله وبركاته هو هي كان لكن عندي عندكم لكم لي
 """.split()
-_PLACEHOLDERS = ["link", "email", "user", "number"]
+_PLACEHOLDERS = ["link", "email", "user", "number", "name"]
 
 
 def find_themes(texts: pd.Series, n_themes: int = 6, n_terms: int = 5) -> pd.DataFrame:

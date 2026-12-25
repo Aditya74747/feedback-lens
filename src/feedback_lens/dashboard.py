@@ -16,7 +16,7 @@ from feedback_lens.loading import (
     read_csv,
     timestamp_column,
 )
-from feedback_lens.pipeline import analyse, complaint_changes
+from feedback_lens.pipeline import TEXT_COLUMNS, analyse, complaint_changes, hide_text
 from feedback_lens.taxonomy import SENTIMENTS, load_taxonomy
 
 SAMPLE = Path("data/sample/results.csv")
@@ -30,8 +30,9 @@ def for_display(data: pd.DataFrame) -> pd.DataFrame:
         date=pd.to_datetime(data["date"]),
         topic=data["topic"].map(load_taxonomy().labels).fillna("Not labelled"),
         language=data["language"].replace(LANGUAGES),
-        english=data["english"].astype("string"),
     )
+    if "english" in data:
+        data["english"] = data["english"].astype("string")
     return data
 
 
@@ -128,12 +129,14 @@ st.title("Customer feedback")
 with st.sidebar:
     upload_form()
 
+is_sample = False
 if "uploaded" in st.session_state:
     results = for_display(st.session_state.uploaded)
     st.caption(st.session_state.report)
 elif path.exists():
     results = for_display(load_results(str(path), path.stat().st_mtime))
-    if path.resolve() == SAMPLE.resolve():
+    is_sample = path.resolve() == SAMPLE.resolve()
+    if is_sample:
         st.caption("Showing made-up sample data. Analyse your own file in the sidebar.")
 else:
     st.error(f"There is no results file at {path}. Analyse a file in the sidebar.")
@@ -232,7 +235,16 @@ with st.card(
         )
 
 with st.card("Messages"):
-    columns = ["date", "network", "topic", "intent", "sentiment", "text", "english"]
+    # Real messages stay hidden, on screen and in the download, until someone asks for them.
+    if "text" in view and not st.toggle(
+        "Show message text",
+        value=is_sample,
+        key=f"show_text_{is_sample}",
+        help="Personal details are masked, but some names can be missed.",
+    ):
+        view = hide_text(view)
+    columns = ["date", "network", "topic", "intent", "sentiment"]
+    columns += [c for c in TEXT_COLUMNS if c in view]
     st.dataframe(
         view[columns].sort_values("date", ascending=False),
         hide_index=True,

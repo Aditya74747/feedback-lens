@@ -25,7 +25,7 @@ def _classifier(args):
 
 
 def _analyze(args) -> None:
-    from .pipeline import analyse
+    from .pipeline import analyse, hide_text
 
     if bool(args.text_column) != bool(args.date_column):
         raise ValueError("--text-column and --date-column must be used together.")
@@ -45,6 +45,8 @@ def _analyze(args) -> None:
         print(
             f"{failed} messages could not be labelled and are left empty. Run again to retry them."
         )
+    if args.hide_text:
+        results = hide_text(results)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     results.to_csv(args.output, index=False, encoding="utf-8-sig")
     print(f"Saved {len(results)} messages to {args.output}")
@@ -54,6 +56,8 @@ def _themes(args) -> None:
     from .themes import find_themes
 
     results = pd.read_csv(args.results, encoding="utf-8-sig")
+    if "text" not in results:
+        raise ValueError("This file was saved with --hide-text, so there is no wording to group.")
     if args.topic:
         results = results[results["topic"] == args.topic]
     texts = results["english"].astype("string").fillna(results["text"])
@@ -97,6 +101,9 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--date-column", help="for files that are not a social-inbox export")
     p.add_argument("--date-format", help="such as %%d/%%m/%%Y; detected if left out")
     p.add_argument("--limit", type=int, help="only analyse the first N messages")
+    p.add_argument(
+        "--hide-text", action="store_true", help="save only labels, not what customers wrote"
+    )
     p.set_defaults(run=_analyze)
 
     p = commands.add_parser("themes", help="group messages by wording")

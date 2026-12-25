@@ -6,6 +6,12 @@ import pandas as pd
 
 LABELS = ["topic", "intent", "sentiment", "english"]
 Classifier = Callable[[str, str], dict | None]
+TEXT_COLUMNS = ["text", "english"]
+
+
+def hide_text(results: pd.DataFrame) -> pd.DataFrame:
+    """Drop what customers wrote and keep the labels, so the result is safer to share."""
+    return results.drop(columns=TEXT_COLUMNS, errors="ignore")
 
 
 def complaint_changes(results: pd.DataFrame) -> pd.DataFrame:
