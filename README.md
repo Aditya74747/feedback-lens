@@ -101,7 +101,9 @@ update those too.
 
 ## Privacy
 
-All data in this repository is made up. No real customer messages are included.
+All data in this repository is made up. It contains no real customer messages, names or figures, and
+it does not describe any real business. Please keep it that way: use invented examples in issues and
+pull requests.
 
 When you analyse your own file:
 
@@ -119,6 +121,18 @@ When you analyse your own file:
 - A message gets one topic, even if it mentions several.
 - Sarcasm and dialect are hard, especially for the `rules` backend.
 
+## What changed from the notebooks
+
+Problems in the first version that are easy to repeat in any text-analysis project:
+
+| Notebook version | Problem | Now |
+|---|---|---|
+| A long list of search-and-replace rules, run in order | Later rules overwrote earlier ones, so specific topics became "general inquiry" | One short topic list, with one answer per message |
+| Dates parsed with a guessed day/month order | Dates were swapped or lost without an error | The format is checked against every row, and you are asked if it is unclear |
+| Repeated texts deleted | Common complaints looked rarer than they were | Each text is labelled once and every copy is counted |
+| Free-text model answers | Chatty replies and errors were saved as if they were labels | Answers must match a schema |
+| No labelled messages | No way to tell if a change helped | An `evaluate` command with accuracy per label |
+
 ## Development
 
 ```bash
@@ -131,4 +145,13 @@ uv run ruff format .
 
 ## License
 
-[MIT](LICENSE)
+The code and the made-up sample data are under the [MIT license](LICENSE). You can use, change and
+share them, including commercially, as long as you keep the copyright notice.
+
+Tools you install separately keep their own licenses:
+
+- The Python packages use permissive licenses such as MIT, BSD and Apache 2.0, except `certifi`,
+  which uses MPL 2.0.
+- Gemma models are not included here. Using one means accepting the
+  [Gemma Terms of Use](https://ai.google.dev/gemma/terms). With `--model` you can pick another
+  Ollama model, which has its own license.
